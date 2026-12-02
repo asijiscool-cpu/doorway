@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doorway Legal Help</title>
+<meta name="description" content="Find free or low-cost immigration legal help near Malvern, PA, in English, Spanish, Arabic, Hindi, French and Portuguese.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600&family=Noto+Sans+Arabic:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600&family=Noto+Serif:wght@500;600&family=Noto+Naskh+Arabic:wght@500;600&family=Noto+Serif+Devanagari:wght@500;600&display=swap">
+<style>
+/* VOICE: formal and exact, like a court-issued guide or a bar association directory; few words.
+   IDEA: a printed legal directory: ruled entries, labelled fields, a numbered intake form.
+   PICTURE: the intake form on the wine band, then the directory itself.
+   COLOUR and TYPE: wine #7b1e3a dominant, rose #f8eef1 support, saffron #f4b740 as a thin accent rule; Noto Serif headings, Noto Sans text.
+   LAYOUT: intake first; directory as full-width ruled rows; a compact two-column reference band; one-line trust row. */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#130d11);--ink:light-dark(#1a1418,#f4ecef);--mute:light-dark(#5d545b,#c4b4ba);
+--wine:light-dark(#7b1e3a,#4a1325);--wine2:light-dark(#5e1229,#3a0e1d);--on:#fff8fa;--rose:light-dark(#f8eef1,#211419);
+--line:light-dark(#e3d3d8,#3a2830);--line2:light-dark(#cdb7be,#4d3640);--sun:#f4b740;--card:light-dark(#ffffff,#1b1216);
+--ok:light-dark(#1d6542,#86d3a9);--warn:light-dark(#8f2400,#ffb293);--link:light-dark(#7b1e3a,#f4b740);
+--serif:"Noto Serif","Noto Naskh Arabic","Noto Serif Devanagari",Georgia,serif;
+--sans:"Noto Sans","Noto Sans Arabic","Noto Sans Devanagari",system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);overflow-x:clip}
+a{color:var(--link)}
+h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:-.005em}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1160px;margin:0 auto}
+:focus-visible{outline:2px solid var(--sun);outline-offset:2px}
+
+header.top{background:var(--wine2);color:var(--on);padding:10px max(5vw,16px);border-bottom:1px solid rgba(255,255,255,.12)}
+header.top .wrap{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.brand{display:flex;gap:10px;align-items:center;color:var(--on);text-decoration:none}
+.brand b{font-family:var(--serif);font-size:21px;font-weight:600}
+.brand small{display:block;font-size:12.5px;opacity:.8}
+.langs{display:flex;flex-wrap:wrap;border:1px solid rgba(255,255,255,.35);border-radius:3px;overflow:hidden}
+.langs button{font:inherit;font-size:14px;min-height:38px;padding:4px 12px;border:0;border-inline-start:1px solid rgba(255,255,255,.25);background:transparent;color:var(--on);cursor:pointer}
+.langs button:first-child{border-inline-start:0}
+.langs button[aria-pressed=true]{background:var(--sun);color:#23110a;font-weight:600}
+
+.hero{background:var(--wine);color:var(--on)}
+.hero .grid2{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:start}
+.hero h1{font-size:clamp(30px,4vw,46px);line-height:1.1;margin:0 0 16px;text-wrap:balance}
+.hero .lede{font-size:17px;margin:0 0 14px;opacity:.92;max-width:44ch}
+.hero .priv{font-size:13.5px;margin:0;opacity:.8;padding-top:12px;border-top:1px solid rgba(255,255,255,.22)}
+.form{background:var(--card);color:var(--ink);border-top:4px solid var(--sun);border-radius:3px;padding:clamp(20px,3vw,32px);box-shadow:0 12px 32px rgba(30,4,14,.28)}
+.step{display:flex;align-items:center;gap:12px;font-size:13px;color:var(--mute)}
+.bar{flex:1;height:2px;background:var(--line);position:relative}.bar i{position:absolute;inset-block:0;inset-inline-start:0;background:var(--wine)}
+.form h2{font-size:clamp(20px,2.2vw,25px);line-height:1.25;margin:14px 0 18px}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.opt{font:inherit;font-size:15.5px;text-align:start;min-height:52px;padding:10px 14px;border:1px solid var(--line2);border-radius:3px;background:var(--card);color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:10px;transition:background .15s,color .15s,border-color .15s}
+.opt::after{content:"›";font-size:20px;line-height:1;color:var(--mute)}
+[dir=rtl] .opt::after{content:"‹"}
+.opt:hover{background:var(--wine);border-color:var(--wine);color:var(--on)}.opt:hover::after{color:var(--on)}
+.qfoot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:14px;font-size:14.5px}
+.link{font:inherit;background:none;border:0;padding:10px 0;color:var(--link);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+
+.disc{border-bottom:1px solid var(--line);background:var(--rose);padding:10px max(5vw,16px);font-size:14px;color:var(--mute)}
+.disc p{margin:0}.disc b{color:var(--ink);font-weight:600}
+
+.head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;border-bottom:2px solid var(--ink);padding-bottom:12px}
+h2.sec{font-size:clamp(24px,2.8vw,32px);line-height:1.15;margin:0}
+.count{font-size:14.5px;color:var(--mute);margin:0}
+.filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0 10px}
+label.f{display:grid;gap:4px;font-size:13px;color:var(--mute)}
+select{font:inherit;font-size:16px;min-height:44px;padding:8px 10px;border-radius:3px;border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.note{color:var(--mute);font-size:13.5px;margin:0 0 18px}
+.alert{border-inline-start:4px solid var(--warn);background:light-dark(#fff4ee,#28150f);padding:12px 16px;margin:0 0 16px;font-size:15px}
+.alert b{color:var(--warn);margin-inline-end:6px}
+.alert.info{border-color:var(--line2);background:var(--rose)}
+
+.entry{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr) minmax(0,auto);gap:16px 28px;padding:20px 0;border-bottom:1px solid var(--line)}
+.entry h3{font-size:18.5px;line-height:1.3;margin:0 0 4px}
+.meta{font-size:14px;color:var(--mute)}
+.tag{display:inline-block;margin-top:8px;font-size:12.5px;padding:2px 8px;border:1px solid var(--warn);color:var(--warn);border-radius:2px}
+dl.fields{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 14px;margin:0;font-size:14.5px}
+dl.fields dt{color:var(--mute)}dl.fields dd{margin:0}
+.interp{color:var(--ok)}
+.acts{display:flex;flex-direction:column;gap:8px;min-width:170px}
+.btn{font:inherit;font-size:14.5px;min-height:42px;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:8px 14px;border-radius:3px;border:1px solid var(--wine);text-decoration:none;color:var(--wine);background:transparent;cursor:pointer;white-space:nowrap}
+.btn.main{background:var(--wine);color:var(--on)}
+:root[data-theme=dark] .btn{border-color:var(--sun);color:var(--sun)}:root[data-theme=dark] .btn.main{background:var(--sun);color:#23110a}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .btn{border-color:var(--sun);color:var(--sun)}:root:not([data-theme=light]) .btn.main{background:var(--sun);color:#23110a}:root:not([data-theme=light]) .bar i{background:var(--sun)}}
+:root[data-theme=dark] .bar i{background:var(--sun)}
+.num{direction:ltr;unicode-bidi:isolate}
+.src{grid-column:1/-1;font-size:12.5px;color:var(--mute);display:flex;flex-wrap:wrap;gap:4px 14px}
+.src a{color:inherit}
+.src button{font:inherit;background:none;border:0;padding:0;color:inherit;text-decoration:underline;cursor:pointer}
+.empty{padding:24px 0;color:var(--mute)}
+
+.ref{background:var(--rose);border-top:1px solid var(--line)}
+.cols{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,56px)}
+.ref h2{font-size:22px;margin:0 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line2)}
+dl.terms{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 18px;margin:0;font-size:15px}
+dl.terms dt{font-family:var(--serif);font-weight:600}dl.terms dd{margin:0;color:var(--mute)}
+ol.scam{margin:0;padding-inline-start:20px;font-size:15px}ol.scam li{margin-bottom:6px}
+.res{margin-top:18px;font-size:14px;display:flex;flex-wrap:wrap;gap:6px 16px}
+.res b{width:100%;font-weight:600}
+.trust{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;padding-block:22px}
+.trust div{font-size:14.5px;border-inline-start:3px solid var(--sun);padding-inline-start:12px}
+.trust b{display:block;font-family:var(--serif);font-size:16px}
+.trust span{color:var(--mute)}
+.fb{background:var(--wine);color:var(--on);padding:22px max(5vw,16px)}
+.fb .wrap{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between}
+.fb h2{font-size:20px;margin:0}
+.fb .btn{border-color:var(--on);color:var(--on);min-width:110px}.fb .btn.main{background:var(--sun);border-color:var(--sun);color:#23110a}
+.fb .btn:disabled{opacity:.6}
+footer{padding:18px max(5vw,16px);font-size:13px;color:var(--mute)}
+footer p{margin:0}
+@media(max-width:900px){.hero .grid2{grid-template-columns:minmax(0,1fr)}.entry{grid-template-columns:minmax(0,1fr)}.acts{flex-direction:row;flex-wrap:wrap}.cols,.trust{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.opts,.filters{grid-template-columns:minmax(0,1fr)}.brand small{display:none}.langs button{padding:4px 9px}dl.terms{grid-template-columns:minmax(0,1fr)}dl.terms dd{margin-bottom:6px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+.fade{animation:fade .2s ease}@keyframes fade{from{opacity:0}to{opacity:1}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top" id="top">
+    <svg width="30" height="30" viewBox="0 0 34 34" aria-hidden="true"><rect x="7" y="3" width="20" height="29" rx="1" fill="none" stroke="#f4b740" stroke-width="2.2"/><path d="M11 32V8l12-3v27" fill="#f4b740"/><circle cx="20" cy="19" r="1.5" fill="#5e1229"/></svg>
+    <span><b>Doorway</b><small data-t="tag"></small></span>
+  </a>
+  <nav class="langs" id="langs" aria-label="Language"></nav>
+</div></header>
+
+<section class="hero band" aria-labelledby="h1"><div class="wrap grid2">
+  <div>
+    <h1 id="h1" data-t="h1"></h1>
+    <p class="lede" data-t="lede"></p>
+    <p class="priv" data-t="privShort"></p>
+  </div>
+  <div class="form" id="qcard" aria-live="polite"></div>
+</div></section>
+
+<div class="disc"><div class="wrap"><p><b data-t="disclaimer"></b> <span data-t="emergency"></span></p></div></div>
+
+<section class="band" id="results" aria-labelledby="rh"><div class="wrap">
+  <div class="head"><h2 class="sec" id="rh" data-t="results"></h2><p id="count" class="count" aria-live="polite"></p></div>
+  <div class="filters">
+    <label class="f"><span data-t="fIssue"></span><select id="fIssue"></select></label>
+    <label class="f"><span data-t="fCost"></span><select id="fCost"></select></label>
+    <label class="f"><span data-t="fLang"></span><select id="fLang"></select></label>
+  </div>
+  <p class="note" data-t="orderNote"></p>
+  <div id="urgent"></div>
+  <div id="hindi"></div>
+  <div id="list"></div>
+  <p class="note" style="margin-top:14px" data-t="checked"></p>
+</div></section>
+
+<section class="band ref" id="learn"><div class="wrap cols">
+  <div><h2 data-t="learnTitle"></h2><dl class="terms" id="gloss"></dl></div>
+  <div>
+    <h2 data-t="scamTitle"></h2>
+    <ol class="scam" id="scam"></ol>
+    <div class="res"><b data-t="moreHelp"></b>
+      <a href="https://www.pa211.org" data-ev="out-211" data-t="m211"></a>
+      <a href="https://www.immigrationlawhelp.org" data-ev="out-ilh" data-t="mIlh"></a>
+      <a href="https://www.justice.gov/eoir/list-pro-bono-legal-service-providers" data-ev="out-eoir" data-t="mEoir"></a>
+      <a href="https://locator.ice.gov" data-ev="out-locator" data-t="mLocator"></a>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" style="padding-block:0" aria-label="Trust"><div class="wrap trust">
+  <div><b data-t="t1h"></b><span data-t="t1"></span></div>
+  <div><b data-t="t2h"></b><span data-t="t2"></span></div>
+  <div><b data-t="t3h"></b><span data-t="t3"></span></div>
+</div></section>
+
+<section class="fb" aria-labelledby="fbq"><div class="wrap">
+  <h2 id="fbq" data-t="fbQ"></h2>
+  <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+    <button class="btn main" id="fbYes" data-t="fbYes"></button>
+    <button class="btn" id="fbNo" data-t="fbNo"></button>
+    <span id="fbMsg" aria-live="polite"></span>
+  </div>
+</div></section>
+
+<footer><div class="wrap"><p data-t="footer"></p></div></footer>
+
+<script>
+{
+/* ===== Impact tracking (privacy-friendly) =====
+   Set GOATCOUNTER to your GoatCounter site code (e.g. "doorway-malvern") once the site is hosted publicly.
+   It counts page views and the anonymous events listed in README.md. No cookies, no personal data. */
+const GOATCOUNTER = "";
+if (GOATCOUNTER) {
+  const s = document.createElement("script");
+  s.async = true; s.src = "https://gc.zgo.at/count.js";
+  s.dataset.goatcounter = "https://" + GOATCOUNTER + ".goatcounter.com/count";
+  document.head.appendChild(s);
+}
+function track(name) {
+  try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: name, title: name, event: true }); } catch (e) {}
+}
+
+const LANGS = [["en","English"],["es","Español"],["ar","العربية"],["hi","हिन्दी"],["fr","Français"],["pt","Português"]];
+const ISSUES = ["court","asylum","family","citizen","daca","victim","youth","unsure"];
+
+const T = {
+en:{tag:"Immigration legal help near Malvern, PA",h1:"Find free or low-cost immigration legal help near you",lede:"Answer four quick questions. We'll show trusted nonprofits and legal clinics near Malvern, PA that handle your kind of case.",privShort:"No sign-up. We never ask your name or immigration status.",
+step:"Question {n} of 4",q1:"What do you need help with?",iss_court:"Immigration court or deportation",iss_asylum:"Asylum (afraid to return home)",iss_family:"Family visa or green card",iss_citizen:"Becoming a U.S. citizen",iss_daca:"DACA, TPS, or work permit",iss_victim:"I was a victim of a crime or abuse",iss_youth:"Help for a child or young person",iss_unsure:"I'm not sure",
+q2:"Do you or a family member have an immigration court date, or is someone detained?",yes:"Yes",no:"No",unsure:"Not sure",q3:"What can you afford?",cost_free:"Free only",cost_low:"Free or low cost",cost_any:"Show everything",q4:"What language do you want help in?",lang_any:"Any language",back:"Back",skip:"Skip questions and see all places",doneTitle:"Here are places that may help you",doneBody:"Scroll down to see them. You can change your answers with the filters.",see:"See results",reset:"Start over",
+disclaimer:"This site is not a law firm and does not give legal advice. It helps you find people who can.",emergency:"In an emergency, call 911.",results:"Places that may be able to help",orderNote:"Listed by court experience (if you have a court date), then language, then distance from Malvern. We do not rank or recommend any provider.",fIssue:"Help with",fCost:"Cost",fLang:"Language",all:"Everything",
+count:"{n} places match your answers",none:"No places match all your answers. Try \"Show everything\" for cost or \"Any language\".",urgentTitle:"Court date or someone detained? Act today.",urgentBody:"Call a place that goes to immigration court now. Missing a court date can lead to a deportation order. Places that handle court cases are listed first.",
+c_free:"Free",c_sliding:"Sliding scale (based on income)",c_low:"Low cost / small fee",courtTag:"Goes to immigration court",speaks:"Staff speak",interp:"Interpreters available for other languages",interpFor:"Ask for a {lang} interpreter when you call",miles:"About {n} miles from Malvern",handles:"Handles",call:"Call",web:"Website",dir:"Directions",source:"Source",report:"Report wrong info",reported:"Thank you. We'll recheck this listing.",
+noHindi:"No place here lists Hindi-speaking staff. Places marked with interpreters can usually arrange one. Ask for a Hindi interpreter when you call.",checked:"Information gathered from public directories on December 1, 2026. Please call to confirm hours, fees and whether they are taking new clients.",
+svc_court:"Court / deportation",svc_asylum:"Asylum",svc_family:"Family / green card",svc_citizen:"Citizenship",svc_daca:"DACA / TPS / work permit",svc_victim:"Crime victims",svc_youth:"Children & youth",
+n_limited:"Law school clinic with limited spots. Call to ask if they are taking new cases.",n_referral:"Connects you with a private immigration lawyer. The first 30-minute meeting costs $25; after that, the lawyer sets the fee. Open Mon–Fri, 8:30am–4pm.",n_forms:"Helps fill out immigration forms and offers citizenship classes. Fees depend on income and family size.",n_hias:"By appointment only. Call for intake on Wednesdays 9:30am–12pm or Thursdays 2–4:30pm.",n_nsc:"Serves Chester County. Charges a small fee for the first consultation.",n_text:"You can text or call. Some help with application fees may be available.",n_css:"Does not take asylum or employment cases. You can start online 24/7 on their website.",n_acana:"Serves African, Caribbean and other immigrants. Speaks many African languages. Open Mon–Thu, 10am–6pm.",n_youth:"Children and young people only. No walk-ins.",
+learnTitle:"Know the words",scamTitle:"Protect yourself from scams",s1:"Only a licensed lawyer or a DOJ-accredited representative can give you immigration legal advice.",s2:"A \"notario\" or \"immigration consultant\" is not a lawyer in the United States.",s3:"Never sign a blank form or a form with information that is not true.",s4:"Get a receipt for every payment and keep copies of everything you file.",s5:"No one can promise you a green card or guarantee you will win.",
+g_asylum:"Asylum",g_asylum_d:"Protection for people who fear harm in their home country because of their race, religion, nationality, political opinion or social group.",g_green:"Green card",g_green_d:"Permanent residence: permission to live and work in the U.S. permanently.",g_cit:"Citizenship (naturalization)",g_cit_d:"Becoming a U.S. citizen, usually after holding a green card for several years.",g_daca:"DACA",g_daca_d:"A program that protects some people brought to the U.S. as children from deportation and lets them work.",g_tps:"TPS",g_tps_d:"Temporary Protected Status for people from certain countries facing war or disaster.",g_court:"Immigration court",g_court_d:"Where a judge decides if someone can stay in the U.S. Always go to your hearing.",
+moreHelp:"More places to look",m211:"PA 211: call 211 for local help of any kind",mIlh:"National directory of free and low-cost immigration legal help",mEoir:"U.S. Department of Justice list of free legal service providers",mLocator:"ICE detainee locator: find someone who is detained",
+howTitle:"How we choose listings",howBody:"We only list nonprofits, law school clinics and bar association programs found in official or trusted directories: the U.S. Department of Justice pro bono list, the Immigration Advocates Network directory, HIAS Pennsylvania's resource list and PA 211. Each listing shows its source.",privTitle:"Your privacy",privBody:"We never ask for your name, address or immigration status. Your answers stay on your device. We count visits and button clicks anonymously, without cookies, to learn whether the site is helping.",fixTitle:"Is something wrong?",fixBody:"Information can change. Use \"Report wrong info\" on any listing and we will check it again.",
+fbQ:"Did this site help you find legal help?",fbYes:"Yes",fbNo:"Not yet",fbThanks:"Thank you! Your answer helps us improve.",footer:"Doorway was made by a student volunteer in Malvern, PA. Listings are information only, not endorsements.",translations:"Translations are being checked by native speakers. If something is unclear, please tell us."},
+
+es:{tag:"Ayuda legal de inmigración cerca de Malvern, PA",h1:"Encuentre ayuda legal de inmigración gratis o de bajo costo cerca de usted",lede:"Responda cuatro preguntas rápidas. Le mostraremos organizaciones sin fines de lucro y clínicas legales de confianza cerca de Malvern, PA, que atienden su tipo de caso.",privShort:"Sin registrarse. Nunca le pedimos su nombre ni su estatus migratorio.",
+step:"Pregunta {n} de 4",q1:"¿Con qué necesita ayuda?",iss_court:"Corte de inmigración o deportación",iss_asylum:"Asilo (miedo de regresar a su país)",iss_family:"Visa familiar o green card",iss_citizen:"Hacerse ciudadano de EE. UU.",iss_daca:"DACA, TPS o permiso de trabajo",iss_victim:"Fui víctima de un delito o abuso",iss_youth:"Ayuda para un niño o joven",iss_unsure:"No estoy seguro",
+q2:"¿Usted o un familiar tiene una cita en la corte de inmigración, o hay alguien detenido?",yes:"Sí",no:"No",unsure:"No estoy seguro",q3:"¿Cuánto puede pagar?",cost_free:"Solo gratis",cost_low:"Gratis o de bajo costo",cost_any:"Mostrar todo",q4:"¿En qué idioma quiere recibir ayuda?",lang_any:"Cualquier idioma",back:"Atrás",skip:"Saltar las preguntas y ver todos los lugares",doneTitle:"Estos lugares pueden ayudarle",doneBody:"Baje para verlos. Puede cambiar sus respuestas con los filtros.",see:"Ver resultados",reset:"Empezar de nuevo",
+disclaimer:"Este sitio no es un bufete de abogados y no da asesoría legal. Le ayuda a encontrar a personas que sí pueden.",emergency:"En una emergencia, llame al 911.",results:"Lugares que podrían ayudarle",orderNote:"Ordenados por experiencia en la corte (si tiene cita en la corte), luego por idioma y luego por distancia desde Malvern. No clasificamos ni recomendamos a ningún proveedor.",fIssue:"Ayuda con",fCost:"Costo",fLang:"Idioma",all:"Todo",
+count:"{n} lugares coinciden con sus respuestas",none:"Ningún lugar coincide con todas sus respuestas. Pruebe \"Mostrar todo\" en costo o \"Cualquier idioma\".",urgentTitle:"¿Tiene cita en la corte o hay alguien detenido? Actúe hoy.",urgentBody:"Llame ahora a un lugar que va a la corte de inmigración. Faltar a una cita en la corte puede resultar en una orden de deportación. Los lugares que llevan casos en la corte aparecen primero.",
+c_free:"Gratis",c_sliding:"Tarifa según ingresos",c_low:"Bajo costo / tarifa pequeña",courtTag:"Va a la corte de inmigración",speaks:"El personal habla",interp:"Intérpretes disponibles para otros idiomas",interpFor:"Pida un intérprete de {lang} cuando llame",miles:"A unas {n} millas de Malvern",handles:"Atiende",call:"Llamar",web:"Sitio web",dir:"Cómo llegar",source:"Fuente",report:"Reportar información incorrecta",reported:"Gracias. Volveremos a revisar este lugar.",
+noHindi:"Ningún lugar aquí indica personal que hable hindi. Los lugares con intérpretes normalmente pueden conseguir uno. Pida un intérprete de hindi cuando llame.",checked:"Información recopilada de directorios públicos el 1 de diciembre de 2026. Llame para confirmar horarios, costos y si aceptan nuevos clientes.",
+svc_court:"Corte / deportación",svc_asylum:"Asilo",svc_family:"Familia / green card",svc_citizen:"Ciudadanía",svc_daca:"DACA / TPS / permiso de trabajo",svc_victim:"Víctimas de delitos",svc_youth:"Niños y jóvenes",
+n_limited:"Clínica de una facultad de derecho con cupos limitados. Llame para preguntar si aceptan casos nuevos.",n_referral:"Le conecta con un abogado de inmigración privado. La primera reunión de 30 minutos cuesta $25; después, el abogado fija el precio. Abierto de lunes a viernes, 8:30 a. m.–4 p. m.",n_forms:"Ayuda a llenar formularios de inmigración y ofrece clases de ciudadanía. Los costos dependen de sus ingresos y del tamaño de su familia.",n_hias:"Solo con cita. Llame para la admisión los miércoles de 9:30 a. m. a 12 p. m. o los jueves de 2 a 4:30 p. m.",n_nsc:"Atiende al condado de Chester. Cobra una tarifa pequeña por la primera consulta.",n_text:"Puede enviar un mensaje de texto o llamar. Puede haber algo de ayuda con los costos de las solicitudes.",n_css:"No acepta casos de asilo ni de empleo. Puede empezar en línea las 24 horas en su sitio web.",n_acana:"Atiende a inmigrantes africanos, caribeños y otros. Habla muchos idiomas africanos. Abierto de lunes a jueves, 10 a. m.–6 p. m.",n_youth:"Solo niños y jóvenes. No se atiende sin cita.",
+learnTitle:"Conozca las palabras",scamTitle:"Protéjase de las estafas",s1:"Solo un abogado con licencia o un representante acreditado por el Departamento de Justicia puede darle asesoría legal de inmigración.",s2:"Un \"notario\" o \"consultor de inmigración\" no es abogado en Estados Unidos.",s3:"Nunca firme un formulario en blanco ni uno con información falsa.",s4:"Pida un recibo por cada pago y guarde copias de todo lo que presente.",s5:"Nadie puede prometerle una green card ni garantizarle que ganará.",
+g_asylum:"Asilo",g_asylum_d:"Protección para personas que temen daño en su país por su raza, religión, nacionalidad, opinión política o grupo social.",g_green:"Green card",g_green_d:"Residencia permanente: permiso para vivir y trabajar en EE. UU. de forma permanente.",g_cit:"Ciudadanía (naturalización)",g_cit_d:"Hacerse ciudadano de EE. UU., normalmente después de tener la green card por varios años.",g_daca:"DACA",g_daca_d:"Programa que protege de la deportación a algunas personas traídas a EE. UU. de niños y les permite trabajar.",g_tps:"TPS",g_tps_d:"Estatus de Protección Temporal para personas de ciertos países con guerra o desastres.",g_court:"Corte de inmigración",g_court_d:"Donde un juez decide si alguien puede quedarse en EE. UU. Siempre vaya a su audiencia.",
+moreHelp:"Más lugares donde buscar",m211:"PA 211: llame al 211 para ayuda local de cualquier tipo",mIlh:"Directorio nacional de ayuda legal de inmigración gratis o de bajo costo",mEoir:"Lista del Departamento de Justicia de proveedores de servicios legales gratuitos",mLocator:"Localizador de detenidos de ICE: encuentre a una persona detenida",
+howTitle:"Cómo elegimos los lugares",howBody:"Solo incluimos organizaciones sin fines de lucro, clínicas de facultades de derecho y programas del colegio de abogados que aparecen en directorios oficiales o de confianza: la lista pro bono del Departamento de Justicia, el directorio de Immigration Advocates Network, la lista de recursos de HIAS Pennsylvania y PA 211. Cada lugar muestra su fuente.",privTitle:"Su privacidad",privBody:"Nunca le pedimos su nombre, dirección ni estatus migratorio. Sus respuestas se quedan en su dispositivo. Contamos visitas y clics de forma anónima, sin cookies, para saber si el sitio está ayudando.",fixTitle:"¿Hay algo incorrecto?",fixBody:"La información puede cambiar. Use \"Reportar información incorrecta\" en cualquier lugar y lo revisaremos de nuevo.",
+fbQ:"¿Este sitio le ayudó a encontrar ayuda legal?",fbYes:"Sí",fbNo:"Todavía no",fbThanks:"¡Gracias! Su respuesta nos ayuda a mejorar.",footer:"Doorway fue creado por un estudiante voluntario en Malvern, PA. La información es solo informativa y no es una recomendación.",translations:"Hablantes nativos están revisando las traducciones. Si algo no está claro, avísenos."},
+
+ar:{tag:"مساعدة قانونية في الهجرة قرب مالفرن، بنسلفانيا",h1:"اعثر على مساعدة قانونية مجانية أو منخفضة التكلفة في قضايا الهجرة بالقرب منك",lede:"أجب عن أربعة أسئلة سريعة. سنعرض لك منظمات غير ربحية وعيادات قانونية موثوقة قرب مالفرن، بنسلفانيا، تتعامل مع نوع قضيتك.",privShort:"بدون تسجيل. لا نسألك أبدًا عن اسمك أو وضعك في الهجرة.",
+step:"السؤال {n} من 4",q1:"ما الذي تحتاج المساعدة فيه؟",iss_court:"محكمة الهجرة أو الترحيل",iss_asylum:"اللجوء (الخوف من العودة إلى بلدك)",iss_family:"تأشيرة عائلية أو البطاقة الخضراء",iss_citizen:"الحصول على الجنسية الأمريكية",iss_daca:"داكا أو الحماية المؤقتة أو تصريح العمل",iss_victim:"كنت ضحية جريمة أو إساءة",iss_youth:"مساعدة لطفل أو شاب",iss_unsure:"لست متأكدًا",
+q2:"هل لديك أو لدى أحد أفراد عائلتك موعد في محكمة الهجرة، أو هل هناك شخص محتجز؟",yes:"نعم",no:"لا",unsure:"لست متأكدًا",q3:"ما الذي يمكنك دفعه؟",cost_free:"مجاني فقط",cost_low:"مجاني أو منخفض التكلفة",cost_any:"اعرض كل شيء",q4:"بأي لغة تريد المساعدة؟",lang_any:"أي لغة",back:"رجوع",skip:"تخطَّ الأسئلة واعرض كل الأماكن",doneTitle:"هذه أماكن قد تساعدك",doneBody:"انزل لرؤيتها. يمكنك تغيير إجاباتك باستخدام عوامل التصفية.",see:"عرض النتائج",reset:"البدء من جديد",
+disclaimer:"هذا الموقع ليس مكتب محاماة ولا يقدم استشارات قانونية. إنه يساعدك في العثور على من يستطيع ذلك.",emergency:"في حالة الطوارئ، اتصل بالرقم 911.",results:"أماكن قد تستطيع مساعدتك",orderNote:"مرتبة حسب الخبرة في المحكمة (إذا كان لديك موعد في المحكمة)، ثم اللغة، ثم المسافة من مالفرن. نحن لا نصنّف أي جهة ولا نوصي بها.",fIssue:"المساعدة في",fCost:"التكلفة",fLang:"اللغة",all:"الكل",
+count:"{n} أماكن تطابق إجاباتك",none:"لا توجد أماكن تطابق كل إجاباتك. جرّب \"اعرض كل شيء\" للتكلفة أو \"أي لغة\".",urgentTitle:"لديك موعد في المحكمة أو شخص محتجز؟ تحرّك اليوم.",urgentBody:"اتصل الآن بجهة تحضر في محكمة الهجرة. التغيب عن موعد المحكمة قد يؤدي إلى أمر بالترحيل. الأماكن التي تتولى قضايا المحكمة تظهر أولاً.",
+c_free:"مجاني",c_sliding:"رسوم حسب الدخل",c_low:"تكلفة منخفضة / رسوم بسيطة",courtTag:"تحضر في محكمة الهجرة",speaks:"يتحدث الموظفون",interp:"يتوفر مترجمون للغات أخرى",interpFor:"اطلب مترجمًا للغة {lang} عند الاتصال",miles:"على بعد حوالي {n} ميلاً من مالفرن",handles:"تتعامل مع",call:"اتصال",web:"الموقع",dir:"الاتجاهات",source:"المصدر",report:"الإبلاغ عن معلومات خاطئة",reported:"شكرًا لك. سنراجع هذه المعلومات مرة أخرى.",
+noHindi:"لا يوجد هنا مكان يذكر موظفين يتحدثون الهندية. الأماكن التي لديها مترجمون يمكنها عادةً توفير مترجم. اطلب مترجمًا للهندية عند الاتصال.",checked:"جُمعت المعلومات من أدلة عامة في 1 ديسمبر 2026. يُرجى الاتصال لتأكيد المواعيد والرسوم وما إذا كانوا يقبلون عملاء جددًا.",
+svc_court:"المحكمة / الترحيل",svc_asylum:"اللجوء",svc_family:"العائلة / البطاقة الخضراء",svc_citizen:"الجنسية",svc_daca:"داكا / الحماية المؤقتة / تصريح العمل",svc_victim:"ضحايا الجرائم",svc_youth:"الأطفال والشباب",
+n_limited:"عيادة تابعة لكلية حقوق بأماكن محدودة. اتصل لتسأل إن كانوا يقبلون قضايا جديدة.",n_referral:"تصلك بمحامي هجرة خاص. أول لقاء لمدة 30 دقيقة يكلف 25 دولارًا، وبعد ذلك يحدد المحامي الأتعاب. مفتوح من الاثنين إلى الجمعة، 8:30 صباحًا حتى 4 مساءً.",n_forms:"تساعد في ملء استمارات الهجرة وتقدم دروسًا للجنسية. الرسوم حسب الدخل وحجم الأسرة.",n_hias:"بموعد فقط. اتصل للتسجيل أيام الأربعاء من 9:30 صباحًا حتى 12 ظهرًا أو الخميس من 2 حتى 4:30 مساءً.",n_nsc:"تخدم مقاطعة تشستر. تفرض رسومًا بسيطة على الاستشارة الأولى.",n_text:"يمكنك إرسال رسالة نصية أو الاتصال. قد تتوفر مساعدة في رسوم الطلبات.",n_css:"لا تقبل قضايا اللجوء أو العمل. يمكنك البدء عبر الإنترنت في أي وقت من خلال موقعهم.",n_acana:"تخدم المهاجرين الأفارقة والكاريبيين وغيرهم. تتحدث لغات أفريقية كثيرة. مفتوح من الاثنين إلى الخميس، 10 صباحًا حتى 6 مساءً.",n_youth:"للأطفال والشباب فقط. لا تُقبل الزيارات بدون موعد.",
+learnTitle:"تعرّف على المصطلحات",scamTitle:"احمِ نفسك من الاحتيال",s1:"فقط المحامي المرخّص أو الممثل المعتمد من وزارة العدل يمكنه تقديم استشارة قانونية في الهجرة.",s2:"\"الكاتب العدل\" (نوتاريو) أو \"مستشار الهجرة\" ليس محاميًا في الولايات المتحدة.",s3:"لا توقّع أبدًا على استمارة فارغة أو استمارة بها معلومات غير صحيحة.",s4:"احصل على إيصال لكل دفعة واحتفظ بنسخ من كل ما تقدمه.",s5:"لا أحد يستطيع أن يعدك بالبطاقة الخضراء أو يضمن لك الفوز.",
+g_asylum:"اللجوء",g_asylum_d:"حماية للأشخاص الذين يخافون من الأذى في بلدهم بسبب العرق أو الدين أو الجنسية أو الرأي السياسي أو الانتماء لفئة اجتماعية.",g_green:"البطاقة الخضراء",g_green_d:"الإقامة الدائمة: إذن بالعيش والعمل في الولايات المتحدة بشكل دائم.",g_cit:"الجنسية (التجنّس)",g_cit_d:"أن تصبح مواطنًا أمريكيًا، عادةً بعد حمل البطاقة الخضراء لعدة سنوات.",g_daca:"داكا (DACA)",g_daca_d:"برنامج يحمي بعض من جاؤوا إلى الولايات المتحدة أطفالاً من الترحيل ويسمح لهم بالعمل.",g_tps:"الحماية المؤقتة (TPS)",g_tps_d:"وضع حماية مؤقت لأشخاص من دول معيّنة تعاني من حرب أو كارثة.",g_court:"محكمة الهجرة",g_court_d:"المكان الذي يقرر فيه القاضي إن كان الشخص يستطيع البقاء في الولايات المتحدة. احضر جلستك دائمًا.",
+moreHelp:"أماكن أخرى للبحث",m211:"PA 211: اتصل بالرقم 211 لأي مساعدة محلية",mIlh:"دليل وطني للمساعدة القانونية المجانية أو منخفضة التكلفة في الهجرة",mEoir:"قائمة وزارة العدل الأمريكية لمقدمي الخدمات القانونية المجانية",mLocator:"محدد مواقع المحتجزين لدى ICE: ابحث عن شخص محتجز",
+howTitle:"كيف نختار الأماكن",howBody:"ندرج فقط المنظمات غير الربحية وعيادات كليات الحقوق وبرامج نقابة المحامين الموجودة في أدلة رسمية أو موثوقة: قائمة وزارة العدل للخدمات المجانية، ودليل Immigration Advocates Network، وقائمة موارد HIAS Pennsylvania، وPA 211. كل مكان يُظهر مصدره.",privTitle:"خصوصيتك",privBody:"لا نسألك أبدًا عن اسمك أو عنوانك أو وضعك في الهجرة. تبقى إجاباتك على جهازك. نحسب الزيارات والنقرات بشكل مجهول ودون ملفات تعريف الارتباط لمعرفة ما إذا كان الموقع يساعد.",fixTitle:"هل هناك خطأ؟",fixBody:"قد تتغير المعلومات. استخدم \"الإبلاغ عن معلومات خاطئة\" في أي مكان وسنراجعه مرة أخرى.",
+fbQ:"هل ساعدك هذا الموقع في العثور على مساعدة قانونية؟",fbYes:"نعم",fbNo:"ليس بعد",fbThanks:"شكرًا لك! إجابتك تساعدنا على التحسين.",footer:"أنشأ Doorway طالب متطوع في مالفرن، بنسلفانيا. المعلومات للعلم فقط وليست توصية.",translations:"يراجع متحدثون أصليون الترجمات. إذا كان هناك شيء غير واضح، يُرجى إخبارنا."},
+
+hi:{tag:"मॉलवर्न, PA के पास इमिग्रेशन कानूनी मदद",h1:"अपने पास मुफ़्त या कम खर्च वाली इमिग्रेशन कानूनी मदद खोजें",lede:"चार छोटे सवालों के जवाब दें। हम आपको मॉलवर्न, PA के पास भरोसेमंद गैर-लाभकारी संस्थाएँ और कानूनी क्लिनिक दिखाएँगे जो आपके तरह के मामले देखते हैं।",privShort:"कोई साइन-अप नहीं। हम कभी आपका नाम या इमिग्रेशन स्टेटस नहीं पूछते।",
+step:"सवाल {n} / 4",q1:"आपको किस चीज़ में मदद चाहिए?",iss_court:"इमिग्रेशन कोर्ट या डिपोर्टेशन",iss_asylum:"शरण (असाइलम) – अपने देश लौटने से डर",iss_family:"फ़ैमिली वीज़ा या ग्रीन कार्ड",iss_citizen:"अमेरिकी नागरिक बनना",iss_daca:"DACA, TPS या वर्क परमिट",iss_victim:"मैं किसी अपराध या दुर्व्यवहार का शिकार हुआ/हुई",iss_youth:"किसी बच्चे या युवा के लिए मदद",iss_unsure:"मुझे पक्का नहीं पता",
+q2:"क्या आपकी या परिवार के किसी सदस्य की इमिग्रेशन कोर्ट में तारीख है, या कोई हिरासत में है?",yes:"हाँ",no:"नहीं",unsure:"पक्का नहीं",q3:"आप कितना खर्च कर सकते हैं?",cost_free:"सिर्फ़ मुफ़्त",cost_low:"मुफ़्त या कम खर्च",cost_any:"सब कुछ दिखाएँ",q4:"आप किस भाषा में मदद चाहते हैं?",lang_any:"कोई भी भाषा",back:"पीछे",skip:"सवाल छोड़ें और सभी जगहें देखें",doneTitle:"ये जगहें आपकी मदद कर सकती हैं",doneBody:"इन्हें देखने के लिए नीचे जाएँ। आप फ़िल्टर से अपने जवाब बदल सकते हैं।",see:"नतीजे देखें",reset:"फिर से शुरू करें",
+disclaimer:"यह साइट कोई लॉ फ़र्म नहीं है और कानूनी सलाह नहीं देती। यह आपको ऐसे लोग ढूँढने में मदद करती है जो दे सकते हैं।",emergency:"आपात स्थिति में 911 पर कॉल करें।",results:"जगहें जो मदद कर सकती हैं",orderNote:"क्रम: कोर्ट का अनुभव (अगर आपकी कोर्ट तारीख है), फिर भाषा, फिर मॉलवर्न से दूरी। हम किसी संस्था को रैंक या सिफ़ारिश नहीं करते।",fIssue:"मदद किसमें",fCost:"खर्च",fLang:"भाषा",all:"सब कुछ",
+count:"{n} जगहें आपके जवाबों से मेल खाती हैं",none:"कोई भी जगह आपके सभी जवाबों से मेल नहीं खाती। खर्च में \"सब कुछ दिखाएँ\" या \"कोई भी भाषा\" चुनकर देखें।",urgentTitle:"कोर्ट की तारीख है या कोई हिरासत में है? आज ही कदम उठाएँ।",urgentBody:"अभी ऐसी जगह को कॉल करें जो इमिग्रेशन कोर्ट में जाती है। कोर्ट की तारीख छूटने पर डिपोर्टेशन का आदेश हो सकता है। कोर्ट के मामले देखने वाली जगहें सबसे ऊपर दिखाई गई हैं।",
+c_free:"मुफ़्त",c_sliding:"आय के हिसाब से फ़ीस",c_low:"कम खर्च / छोटी फ़ीस",courtTag:"इमिग्रेशन कोर्ट में जाती है",speaks:"स्टाफ़ की भाषाएँ",interp:"दूसरी भाषाओं के लिए दुभाषिए उपलब्ध",interpFor:"कॉल करते समय {lang} दुभाषिया माँगें",miles:"मॉलवर्न से लगभग {n} मील",handles:"मामले",call:"कॉल करें",web:"वेबसाइट",dir:"रास्ता",source:"स्रोत",report:"गलत जानकारी बताएँ",reported:"धन्यवाद। हम इस जानकारी को फिर से जाँचेंगे।",
+noHindi:"यहाँ किसी जगह ने हिंदी बोलने वाले स्टाफ़ की जानकारी नहीं दी है। जिन जगहों पर दुभाषिए उपलब्ध हैं, वे आमतौर पर इंतज़ाम कर सकती हैं। कॉल करते समय हिंदी दुभाषिया माँगें।",checked:"जानकारी 1 दिसंबर 2026 को सार्वजनिक निर्देशिकाओं से ली गई। समय, फ़ीस और नए क्लाइंट लेने के बारे में पुष्टि के लिए कॉल करें।",
+svc_court:"कोर्ट / डिपोर्टेशन",svc_asylum:"शरण",svc_family:"परिवार / ग्रीन कार्ड",svc_citizen:"नागरिकता",svc_daca:"DACA / TPS / वर्क परमिट",svc_victim:"अपराध के शिकार",svc_youth:"बच्चे और युवा",
+n_limited:"लॉ स्कूल क्लिनिक, सीमित जगहें। पूछने के लिए कॉल करें कि क्या वे नए मामले ले रहे हैं।",n_referral:"आपको किसी निजी इमिग्रेशन वकील से जोड़ती है। पहली 30 मिनट की मुलाक़ात $25 की है; उसके बाद वकील फ़ीस तय करता है। सोमवार–शुक्रवार, सुबह 8:30–शाम 4 बजे।",n_forms:"इमिग्रेशन फ़ॉर्म भरने में मदद और नागरिकता की कक्षाएँ। फ़ीस आय और परिवार के आकार पर निर्भर है।",n_hias:"सिर्फ़ अपॉइंटमेंट से। बुधवार सुबह 9:30–12 या गुरुवार दोपहर 2–4:30 बजे इनटेक के लिए कॉल करें।",n_nsc:"चेस्टर काउंटी में सेवा देती है। पहली सलाह के लिए छोटी फ़ीस लेती है।",n_text:"आप मैसेज या कॉल कर सकते हैं। आवेदन फ़ीस में कुछ मदद मिल सकती है।",n_css:"शरण या रोज़गार के मामले नहीं लेती। आप उनकी वेबसाइट पर कभी भी ऑनलाइन शुरू कर सकते हैं।",n_acana:"अफ़्रीकी, कैरिबियन और दूसरे प्रवासियों की सेवा करती है। कई अफ़्रीकी भाषाएँ बोलती है। सोमवार–गुरुवार, सुबह 10–शाम 6 बजे।",n_youth:"सिर्फ़ बच्चों और युवाओं के लिए। बिना अपॉइंटमेंट नहीं।",
+learnTitle:"ज़रूरी शब्द जानें",scamTitle:"धोखाधड़ी से बचें",s1:"सिर्फ़ लाइसेंस वाला वकील या न्याय विभाग (DOJ) से मान्यता प्राप्त प्रतिनिधि ही इमिग्रेशन की कानूनी सलाह दे सकता है।",s2:"\"नोटारियो\" या \"इमिग्रेशन कंसल्टेंट\" अमेरिका में वकील नहीं होता।",s3:"कभी भी खाली फ़ॉर्म या गलत जानकारी वाले फ़ॉर्म पर हस्ताक्षर न करें।",s4:"हर भुगतान की रसीद लें और जो भी जमा करें उसकी कॉपी रखें।",s5:"कोई भी ग्रीन कार्ड का वादा या जीत की गारंटी नहीं दे सकता।",
+g_asylum:"शरण (असाइलम)",g_asylum_d:"उन लोगों के लिए सुरक्षा जिन्हें अपने देश में जाति/नस्ल, धर्म, राष्ट्रीयता, राजनीतिक राय या सामाजिक समूह के कारण नुकसान का डर है।",g_green:"ग्रीन कार्ड",g_green_d:"स्थायी निवास: अमेरिका में हमेशा रहने और काम करने की अनुमति।",g_cit:"नागरिकता (नैचुरलाइज़ेशन)",g_cit_d:"अमेरिकी नागरिक बनना, आमतौर पर कुछ साल ग्रीन कार्ड रखने के बाद।",g_daca:"DACA",g_daca_d:"एक कार्यक्रम जो बचपन में अमेरिका लाए गए कुछ लोगों को डिपोर्टेशन से बचाता है और काम करने देता है।",g_tps:"TPS",g_tps_d:"युद्ध या आपदा झेल रहे कुछ देशों के लोगों के लिए अस्थायी सुरक्षित दर्जा।",g_court:"इमिग्रेशन कोर्ट",g_court_d:"जहाँ जज तय करता है कि कोई अमेरिका में रह सकता है या नहीं। अपनी सुनवाई में हमेशा जाएँ।",
+moreHelp:"और कहाँ देखें",m211:"PA 211: किसी भी स्थानीय मदद के लिए 211 पर कॉल करें",mIlh:"मुफ़्त और कम खर्च वाली इमिग्रेशन कानूनी मदद की राष्ट्रीय निर्देशिका",mEoir:"अमेरिकी न्याय विभाग की मुफ़्त कानूनी सेवा देने वालों की सूची",mLocator:"ICE हिरासत लोकेटर: हिरासत में लिए गए व्यक्ति को खोजें",
+howTitle:"हम जगहें कैसे चुनते हैं",howBody:"हम सिर्फ़ वे गैर-लाभकारी संस्थाएँ, लॉ स्कूल क्लिनिक और बार एसोसिएशन कार्यक्रम दिखाते हैं जो आधिकारिक या भरोसेमंद निर्देशिकाओं में हैं: अमेरिकी न्याय विभाग की प्रो बोनो सूची, Immigration Advocates Network निर्देशिका, HIAS Pennsylvania की संसाधन सूची और PA 211। हर जगह के साथ उसका स्रोत दिखाया गया है।",privTitle:"आपकी निजता",privBody:"हम कभी आपका नाम, पता या इमिग्रेशन स्टेटस नहीं पूछते। आपके जवाब आपके डिवाइस पर ही रहते हैं। साइट मदद कर रही है या नहीं, यह जानने के लिए हम बिना कुकीज़ के गुमनाम रूप से विज़िट और क्लिक गिनते हैं।",fixTitle:"कुछ गलत है?",fixBody:"जानकारी बदल सकती है। किसी भी जगह पर \"गलत जानकारी बताएँ\" दबाएँ, हम उसे फिर से जाँचेंगे।",
+fbQ:"क्या इस साइट से आपको कानूनी मदद ढूँढने में सहायता मिली?",fbYes:"हाँ",fbNo:"अभी नहीं",fbThanks:"धन्यवाद! आपका जवाब हमें बेहतर बनने में मदद करता है।",footer:"Doorway को मॉलवर्न, PA के एक छात्र स्वयंसेवक ने बनाया है। यह जानकारी सिर्फ़ सूचना के लिए है, सिफ़ारिश नहीं।",translations:"अनुवादों की जाँच मूल भाषी कर रहे हैं। अगर कुछ स्पष्ट न हो, तो हमें बताएँ।"},
+
+fr:{tag:"Aide juridique en immigration près de Malvern (PA)",h1:"Trouvez une aide juridique en immigration gratuite ou à faible coût près de chez vous",lede:"Répondez à quatre questions rapides. Nous vous montrerons des associations et des cliniques juridiques de confiance près de Malvern (PA) qui traitent votre type de dossier.",privShort:"Sans inscription. Nous ne demandons jamais votre nom ni votre statut d'immigration.",
+step:"Question {n} sur 4",q1:"Pour quoi avez-vous besoin d'aide ?",iss_court:"Tribunal de l'immigration ou expulsion",iss_asylum:"Asile (peur de rentrer dans votre pays)",iss_family:"Visa familial ou carte verte",iss_citizen:"Devenir citoyen américain",iss_daca:"DACA, TPS ou permis de travail",iss_victim:"J'ai été victime d'un crime ou de violences",iss_youth:"Aide pour un enfant ou un jeune",iss_unsure:"Je ne sais pas",
+q2:"Vous ou un membre de votre famille avez-vous une date au tribunal de l'immigration, ou quelqu'un est-il détenu ?",yes:"Oui",no:"Non",unsure:"Je ne sais pas",q3:"Combien pouvez-vous payer ?",cost_free:"Gratuit seulement",cost_low:"Gratuit ou à faible coût",cost_any:"Tout afficher",q4:"Dans quelle langue voulez-vous de l'aide ?",lang_any:"N'importe quelle langue",back:"Retour",skip:"Passer les questions et voir tous les lieux",doneTitle:"Voici des lieux qui peuvent vous aider",doneBody:"Faites défiler pour les voir. Vous pouvez modifier vos réponses avec les filtres.",see:"Voir les résultats",reset:"Recommencer",
+disclaimer:"Ce site n'est pas un cabinet d'avocats et ne donne pas de conseils juridiques. Il vous aide à trouver des personnes qui le peuvent.",emergency:"En cas d'urgence, appelez le 911.",results:"Lieux qui peuvent peut-être vous aider",orderNote:"Classés selon l'expérience au tribunal (si vous avez une audience), puis la langue, puis la distance depuis Malvern. Nous ne classons ni ne recommandons aucun prestataire.",fIssue:"Aide pour",fCost:"Coût",fLang:"Langue",all:"Tout",
+count:"{n} lieux correspondent à vos réponses",none:"Aucun lieu ne correspond à toutes vos réponses. Essayez « Tout afficher » pour le coût ou « N'importe quelle langue ».",urgentTitle:"Une audience ou un proche détenu ? Agissez aujourd'hui.",urgentBody:"Appelez maintenant un lieu qui va au tribunal de l'immigration. Manquer une audience peut entraîner un ordre d'expulsion. Les lieux qui traitent les dossiers au tribunal sont affichés en premier.",
+c_free:"Gratuit",c_sliding:"Tarif selon les revenus",c_low:"Faible coût / petits frais",courtTag:"Va au tribunal de l'immigration",speaks:"Le personnel parle",interp:"Interprètes disponibles pour d'autres langues",interpFor:"Demandez un interprète en {lang} quand vous appelez",miles:"À environ {n} miles de Malvern",handles:"Traite",call:"Appeler",web:"Site web",dir:"Itinéraire",source:"Source",report:"Signaler une erreur",reported:"Merci. Nous allons revérifier ce lieu.",
+noHindi:"Aucun lieu ici n'indique de personnel parlant hindi. Les lieux avec interprètes peuvent généralement en trouver un. Demandez un interprète en hindi quand vous appelez.",checked:"Informations recueillies dans des annuaires publics le 1er décembre 2026. Appelez pour confirmer les horaires, les frais et s'ils acceptent de nouveaux clients.",
+svc_court:"Tribunal / expulsion",svc_asylum:"Asile",svc_family:"Famille / carte verte",svc_citizen:"Citoyenneté",svc_daca:"DACA / TPS / permis de travail",svc_victim:"Victimes de crimes",svc_youth:"Enfants et jeunes",
+n_limited:"Clinique d'une faculté de droit aux places limitées. Appelez pour savoir s'ils prennent de nouveaux dossiers.",n_referral:"Vous met en contact avec un avocat en immigration privé. Le premier rendez-vous de 30 minutes coûte 25 $ ; ensuite, l'avocat fixe ses honoraires. Ouvert du lundi au vendredi, 8 h 30–16 h.",n_forms:"Aide à remplir les formulaires d'immigration et propose des cours de citoyenneté. Les frais dépendent des revenus et de la taille de la famille.",n_hias:"Sur rendez-vous uniquement. Appelez pour l'accueil le mercredi de 9 h 30 à 12 h ou le jeudi de 14 h à 16 h 30.",n_nsc:"Dessert le comté de Chester. Petits frais pour la première consultation.",n_text:"Vous pouvez envoyer un SMS ou appeler. Une aide pour les frais de dossier est parfois possible.",n_css:"Ne traite pas les dossiers d'asile ni d'emploi. Vous pouvez commencer en ligne 24 h/24 sur leur site.",n_acana:"Sert les immigrants africains, caribéens et autres. Parle de nombreuses langues africaines. Ouvert du lundi au jeudi, 10 h–18 h.",n_youth:"Enfants et jeunes uniquement. Pas d'accueil sans rendez-vous.",
+learnTitle:"Comprendre les mots",scamTitle:"Protégez-vous des arnaques",s1:"Seul un avocat agréé ou un représentant accrédité par le ministère de la Justice peut vous donner des conseils juridiques en immigration.",s2:"Un « notario » ou « consultant en immigration » n'est pas un avocat aux États-Unis.",s3:"Ne signez jamais un formulaire vide ou contenant de fausses informations.",s4:"Demandez un reçu pour chaque paiement et gardez une copie de tout ce que vous déposez.",s5:"Personne ne peut vous promettre une carte verte ni garantir que vous gagnerez.",
+g_asylum:"Asile",g_asylum_d:"Protection pour les personnes qui craignent des persécutions dans leur pays à cause de leur race, religion, nationalité, opinion politique ou groupe social.",g_green:"Carte verte",g_green_d:"Résidence permanente : permission de vivre et travailler aux États-Unis de façon permanente.",g_cit:"Citoyenneté (naturalisation)",g_cit_d:"Devenir citoyen américain, en général après avoir eu la carte verte pendant plusieurs années.",g_daca:"DACA",g_daca_d:"Programme qui protège de l'expulsion certaines personnes arrivées aux États-Unis enfants et leur permet de travailler.",g_tps:"TPS",g_tps_d:"Statut de protection temporaire pour les personnes de certains pays touchés par la guerre ou une catastrophe.",g_court:"Tribunal de l'immigration",g_court_d:"Là où un juge décide si une personne peut rester aux États-Unis. Allez toujours à votre audience.",
+moreHelp:"Autres ressources",m211:"PA 211 : appelez le 211 pour toute aide locale",mIlh:"Annuaire national d'aide juridique en immigration gratuite ou à faible coût",mEoir:"Liste du ministère de la Justice des prestataires de services juridiques gratuits",mLocator:"Localisateur de détenus de l'ICE : retrouver une personne détenue",
+howTitle:"Comment nous choisissons les lieux",howBody:"Nous ne listons que des associations, des cliniques de facultés de droit et des programmes du barreau présents dans des annuaires officiels ou fiables : la liste pro bono du ministère de la Justice, l'annuaire d'Immigration Advocates Network, la liste de ressources de HIAS Pennsylvania et PA 211. Chaque fiche indique sa source.",privTitle:"Votre vie privée",privBody:"Nous ne demandons jamais votre nom, votre adresse ni votre statut d'immigration. Vos réponses restent sur votre appareil. Nous comptons les visites et les clics de façon anonyme, sans cookies, pour savoir si le site est utile.",fixTitle:"Une erreur ?",fixBody:"Les informations peuvent changer. Utilisez « Signaler une erreur » sur n'importe quelle fiche et nous la revérifierons.",
+fbQ:"Ce site vous a-t-il aidé à trouver une aide juridique ?",fbYes:"Oui",fbNo:"Pas encore",fbThanks:"Merci ! Votre réponse nous aide à nous améliorer.",footer:"Doorway a été créé par un élève bénévole de Malvern (PA). Les fiches sont informatives et ne constituent pas une recommandation.",translations:"Les traductions sont en cours de vérification par des locuteurs natifs. Si quelque chose n'est pas clair, dites-le-nous."},
+
+pt:{tag:"Ajuda jurídica de imigração perto de Malvern, PA",h1:"Encontre ajuda jurídica de imigração gratuita ou de baixo custo perto de você",lede:"Responda quatro perguntas rápidas. Vamos mostrar organizações sem fins lucrativos e clínicas jurídicas confiáveis perto de Malvern, PA, que cuidam do seu tipo de caso.",privShort:"Sem cadastro. Nunca pedimos seu nome nem seu status imigratório.",
+step:"Pergunta {n} de 4",q1:"Com o que você precisa de ajuda?",iss_court:"Tribunal de imigração ou deportação",iss_asylum:"Asilo (medo de voltar ao seu país)",iss_family:"Visto familiar ou green card",iss_citizen:"Tornar-se cidadão americano",iss_daca:"DACA, TPS ou autorização de trabalho",iss_victim:"Fui vítima de um crime ou abuso",iss_youth:"Ajuda para uma criança ou jovem",iss_unsure:"Não tenho certeza",
+q2:"Você ou alguém da sua família tem uma audiência no tribunal de imigração, ou há alguém detido?",yes:"Sim",no:"Não",unsure:"Não tenho certeza",q3:"Quanto você pode pagar?",cost_free:"Só gratuito",cost_low:"Gratuito ou de baixo custo",cost_any:"Mostrar tudo",q4:"Em que idioma você quer ajuda?",lang_any:"Qualquer idioma",back:"Voltar",skip:"Pular as perguntas e ver todos os lugares",doneTitle:"Estes lugares podem ajudar você",doneBody:"Role a página para vê-los. Você pode mudar suas respostas com os filtros.",see:"Ver resultados",reset:"Começar de novo",
+disclaimer:"Este site não é um escritório de advocacia e não dá orientação jurídica. Ele ajuda você a encontrar quem pode dar.",emergency:"Em uma emergência, ligue para o 911.",results:"Lugares que podem ajudar",orderNote:"Organizados por experiência em tribunal (se você tem audiência), depois idioma, depois distância de Malvern. Não classificamos nem recomendamos nenhum prestador.",fIssue:"Ajuda com",fCost:"Custo",fLang:"Idioma",all:"Tudo",
+count:"{n} lugares combinam com suas respostas",none:"Nenhum lugar combina com todas as suas respostas. Tente \"Mostrar tudo\" no custo ou \"Qualquer idioma\".",urgentTitle:"Tem audiência ou alguém detido? Aja hoje.",urgentBody:"Ligue agora para um lugar que atua no tribunal de imigração. Faltar a uma audiência pode resultar em uma ordem de deportação. Os lugares que cuidam de casos no tribunal aparecem primeiro.",
+c_free:"Gratuito",c_sliding:"Taxa conforme a renda",c_low:"Baixo custo / taxa pequena",courtTag:"Atua no tribunal de imigração",speaks:"A equipe fala",interp:"Intérpretes disponíveis para outros idiomas",interpFor:"Peça um intérprete de {lang} quando ligar",miles:"A cerca de {n} milhas de Malvern",handles:"Atende",call:"Ligar",web:"Site",dir:"Como chegar",source:"Fonte",report:"Informar dado errado",reported:"Obrigado. Vamos verificar este lugar de novo.",
+noHindi:"Nenhum lugar aqui informa equipe que fale hindi. Os lugares com intérpretes normalmente conseguem um. Peça um intérprete de hindi quando ligar.",checked:"Informações reunidas de diretórios públicos em 1º de dezembro de 2026. Ligue para confirmar horários, taxas e se estão aceitando novos clientes.",
+svc_court:"Tribunal / deportação",svc_asylum:"Asilo",svc_family:"Família / green card",svc_citizen:"Cidadania",svc_daca:"DACA / TPS / autorização de trabalho",svc_victim:"Vítimas de crimes",svc_youth:"Crianças e jovens",
+n_limited:"Clínica de faculdade de direito com vagas limitadas. Ligue para saber se estão aceitando novos casos.",n_referral:"Coloca você em contato com um advogado de imigração particular. A primeira reunião de 30 minutos custa US$ 25; depois, o advogado define o valor. Aberto de segunda a sexta, 8h30–16h.",n_forms:"Ajuda a preencher formulários de imigração e oferece aulas de cidadania. As taxas dependem da renda e do tamanho da família.",n_hias:"Somente com hora marcada. Ligue para o atendimento inicial às quartas, 9h30–12h, ou às quintas, 14h–16h30.",n_nsc:"Atende o condado de Chester. Cobra uma pequena taxa pela primeira consulta.",n_text:"Você pode mandar mensagem de texto ou ligar. Pode haver alguma ajuda com as taxas de pedidos.",n_css:"Não aceita casos de asilo nem de emprego. Você pode começar on-line 24 horas pelo site.",n_acana:"Atende imigrantes africanos, caribenhos e outros. Fala muitas línguas africanas. Aberto de segunda a quinta, 10h–18h.",n_youth:"Somente crianças e jovens. Não atende sem hora marcada.",
+learnTitle:"Entenda as palavras",scamTitle:"Proteja-se contra golpes",s1:"Somente um advogado licenciado ou um representante credenciado pelo Departamento de Justiça pode dar orientação jurídica de imigração.",s2:"Um \"notário\" ou \"consultor de imigração\" não é advogado nos Estados Unidos.",s3:"Nunca assine um formulário em branco ou com informações falsas.",s4:"Peça recibo de todo pagamento e guarde cópias de tudo o que entregar.",s5:"Ninguém pode prometer um green card nem garantir que você vai ganhar.",
+g_asylum:"Asilo",g_asylum_d:"Proteção para pessoas que temem perseguição no seu país por raça, religião, nacionalidade, opinião política ou grupo social.",g_green:"Green card",g_green_d:"Residência permanente: permissão para morar e trabalhar nos EUA de forma permanente.",g_cit:"Cidadania (naturalização)",g_cit_d:"Tornar-se cidadão americano, geralmente depois de ter o green card por alguns anos.",g_daca:"DACA",g_daca_d:"Programa que protege da deportação algumas pessoas trazidas aos EUA quando crianças e permite que trabalhem.",g_tps:"TPS",g_tps_d:"Status de Proteção Temporária para pessoas de certos países em guerra ou desastre.",g_court:"Tribunal de imigração",g_court_d:"Onde um juiz decide se alguém pode ficar nos EUA. Sempre compareça à sua audiência.",
+moreHelp:"Outros lugares para procurar",m211:"PA 211: ligue 211 para qualquer ajuda local",mIlh:"Diretório nacional de ajuda jurídica de imigração gratuita ou de baixo custo",mEoir:"Lista do Departamento de Justiça de prestadores de serviços jurídicos gratuitos",mLocator:"Localizador de detidos do ICE: encontre uma pessoa detida",
+howTitle:"Como escolhemos os lugares",howBody:"Só listamos organizações sem fins lucrativos, clínicas de faculdades de direito e programas da ordem dos advogados que aparecem em diretórios oficiais ou confiáveis: a lista pro bono do Departamento de Justiça, o diretório da Immigration Advocates Network, a lista de recursos da HIAS Pennsylvania e o PA 211. Cada lugar mostra sua fonte.",privTitle:"Sua privacidade",privBody:"Nunca pedimos seu nome, endereço ou status imigratório. Suas respostas ficam no seu aparelho. Contamos visitas e cliques de forma anônima, sem cookies, para saber se o site está ajudando.",fixTitle:"Algo errado?",fixBody:"As informações podem mudar. Use \"Informar dado errado\" em qualquer lugar e vamos verificar de novo.",
+fbQ:"Este site ajudou você a encontrar ajuda jurídica?",fbYes:"Sim",fbNo:"Ainda não",fbThanks:"Obrigado! Sua resposta nos ajuda a melhorar.",footer:"O Doorway foi criado por um estudante voluntário em Malvern, PA. As informações são apenas informativas, não recomendações.",translations:"As traduções estão sendo revisadas por falantes nativos. Se algo não estiver claro, avise-nos."}
+};
+
+const LNAME = {en:{en:"English",es:"Spanish",ar:"Arabic",hi:"Hindi",fr:"French",pt:"Portuguese"},es:{en:"inglés",es:"español",ar:"árabe",hi:"hindi",fr:"francés",pt:"portugués"},ar:{en:"الإنجليزية",es:"الإسبانية",ar:"العربية",hi:"الهندية",fr:"الفرنسية",pt:"البرتغالية"},hi:{en:"अंग्रेज़ी",es:"स्पेनिश",ar:"अरबी",hi:"हिंदी",fr:"फ़्रेंच",pt:"पुर्तगाली"},fr:{en:"anglais",es:"espagnol",ar:"arabe",hi:"hindi",fr:"français",pt:"portugais"},pt:{en:"inglês",es:"espanhol",ar:"árabe",hi:"hindi",fr:"francês",pt:"português"}};
+
+
+/* Shorter copy, price ranges and new labels (v2). Merged over T. */
+const OVR = {
+en:{lede:"Answer four questions to see vetted nonprofits and legal clinics near Malvern, PA.",doneBody:"Your results are below. Adjust them anytime with the filters.",
+q3:"How much can you pay for a first consultation?",p0:"Free only ($0)",p50:"Up to $50",p100:"Up to $100",pany:"Any amount",fCost:"First consultation",price:"First consultation",
+none:"No match for every answer. Try \"Any amount\" or \"Any language\".",orderNote:"Ordered by court experience when urgent, then language, then distance. No provider is ranked or endorsed.",checked:"Fees and hours taken from public directories on Dec 1, 2026. Call to confirm.",
+urgentBody:"Call a provider that handles court cases now. Missing a hearing can lead to a deportation order.",noHindi:"No listed provider has Hindi-speaking staff. Ask for a Hindi interpreter when you call.",interp:"Interpreters available",
+pr_free:"Free",pr_ccba:"$25 for 30 minutes, then the lawyer's fees",pr_esp:"Free or small fee",pr_nsc:"About $60",pr_small:"Small fee; call to ask",pr_slide:"Based on income",
+n_limited:"Limited spots; call to ask about new cases.",n_referral:"Refers you to a private immigration lawyer. Mon–Fri, 8:30am–4pm.",n_forms:"Form help and citizenship classes.",n_hias:"Appointment only. Phone intake Wed 9:30am–12pm, Thu 2–4:30pm.",n_nsc:"Serves Chester County.",n_text:"Text or call.",n_css:"No asylum or employment cases. Online intake 24/7.",n_acana:"Many African languages. Mon–Thu, 10am–6pm.",n_youth:"Children and youth only. No walk-ins.",
+learnTitle:"Key terms",scamTitle:"Avoid scams",s1:"Only licensed lawyers and DOJ-accredited representatives may give immigration legal advice.",s2:"A \"notario\" is not a lawyer in the United States.",s3:"Never sign blank or false forms. Keep every receipt and copy.",
+g_asylum_d:"Protection for people who fear persecution in their home country.",g_green_d:"Permanent permission to live and work in the U.S.",g_cit_d:"Becoming a U.S. citizen, usually after years with a green card.",g_daca_d:"Protection from deportation for some people brought here as children.",g_tps_d:"Temporary protection for people from countries facing war or disaster.",g_court_d:"Where a judge decides if you can stay. Always attend your hearing.",
+moreHelp:"More resources",m211:"PA 211 (dial 211)",mIlh:"National legal help directory",mEoir:"DOJ free legal providers",mLocator:"ICE detainee locator",
+t1h:"Vetted sources",t1:"DOJ, Immigration Advocates Network, HIAS PA and PA 211.",t2h:"Private",t2:"No names, no immigration status, no cookies.",t3h:"Kept accurate",t3:"See an error? Report it on the listing.",
+footer:"Created by a student volunteer in Malvern, PA. Information only; not legal advice or an endorsement. Translations are under native-speaker review."},
+
+es:{lede:"Responda cuatro preguntas para ver organizaciones sin fines de lucro y clínicas legales verificadas cerca de Malvern, PA.",doneBody:"Sus resultados están abajo. Puede ajustarlos con los filtros.",
+q3:"¿Cuánto puede pagar por una primera consulta?",p0:"Solo gratis ($0)",p50:"Hasta $50",p100:"Hasta $100",pany:"Cualquier monto",fCost:"Primera consulta",price:"Primera consulta",
+none:"Nada coincide con todas sus respuestas. Pruebe \"Cualquier monto\" o \"Cualquier idioma\".",orderNote:"Ordenados por experiencia en la corte si es urgente, luego idioma y luego distancia. No clasificamos ni recomendamos a ningún proveedor.",checked:"Costos y horarios tomados de directorios públicos el 1 de diciembre de 2026. Llame para confirmar.",
+urgentBody:"Llame ahora a un proveedor que lleve casos en la corte. Faltar a una audiencia puede resultar en una orden de deportación.",noHindi:"Ningún proveedor tiene personal que hable hindi. Pida un intérprete de hindi cuando llame.",interp:"Intérpretes disponibles",
+pr_free:"Gratis",pr_ccba:"$25 por 30 minutos, luego los honorarios del abogado",pr_esp:"Gratis o tarifa pequeña",pr_nsc:"Unos $60",pr_small:"Tarifa pequeña; llame para preguntar",pr_slide:"Según sus ingresos",
+n_limited:"Cupos limitados; llame para preguntar por casos nuevos.",n_referral:"Le refiere a un abogado de inmigración privado. Lun–vie, 8:30 a. m.–4 p. m.",n_forms:"Ayuda con formularios y clases de ciudadanía.",n_hias:"Solo con cita. Admisión por teléfono: mié 9:30 a. m.–12 p. m., jue 2–4:30 p. m.",n_nsc:"Atiende al condado de Chester.",n_text:"Envíe un texto o llame.",n_css:"No acepta casos de asilo ni de empleo. Admisión en línea 24/7.",n_acana:"Muchos idiomas africanos. Lun–jue, 10 a. m.–6 p. m.",n_youth:"Solo niños y jóvenes. Sin visitas sin cita.",
+learnTitle:"Términos clave",scamTitle:"Evite estafas",s1:"Solo abogados con licencia y representantes acreditados por el DOJ pueden dar asesoría legal de inmigración.",s2:"Un \"notario\" no es abogado en Estados Unidos.",s3:"Nunca firme formularios en blanco o falsos. Guarde recibos y copias.",
+g_asylum_d:"Protección para quienes temen persecución en su país.",g_green_d:"Permiso permanente para vivir y trabajar en EE. UU.",g_cit_d:"Hacerse ciudadano, normalmente tras años con green card.",g_daca_d:"Protección contra la deportación para algunas personas traídas de niños.",g_tps_d:"Protección temporal para personas de países en guerra o desastre.",g_court_d:"Donde un juez decide si puede quedarse. Siempre asista a su audiencia.",
+moreHelp:"Más recursos",m211:"PA 211 (marque 211)",mIlh:"Directorio nacional de ayuda legal",mEoir:"Proveedores legales gratuitos del DOJ",mLocator:"Localizador de detenidos de ICE",
+t1h:"Fuentes verificadas",t1:"DOJ, Immigration Advocates Network, HIAS PA y PA 211.",t2h:"Privado",t2:"Sin nombres, sin estatus migratorio, sin cookies.",t3h:"Información al día",t3:"¿Ve un error? Repórtelo en el listado.",
+footer:"Creado por un estudiante voluntario en Malvern, PA. Solo informativo; no es asesoría legal ni recomendación. Traducciones en revisión por hablantes nativos."},
+
+ar:{lede:"أجب عن أربعة أسئلة لترى منظمات غير ربحية وعيادات قانونية موثوقة قرب مالفرن، بنسلفانيا.",doneBody:"نتائجك في الأسفل. يمكنك تعديلها في أي وقت باستخدام عوامل التصفية.",
+q3:"كم يمكنك أن تدفع مقابل الاستشارة الأولى؟",p0:"مجاني فقط (0 دولار)",p50:"حتى 50 دولارًا",p100:"حتى 100 دولار",pany:"أي مبلغ",fCost:"الاستشارة الأولى",price:"الاستشارة الأولى",
+none:"لا توجد نتيجة تطابق كل إجاباتك. جرّب \"أي مبلغ\" أو \"أي لغة\".",orderNote:"مرتبة حسب الخبرة في المحكمة عند الاستعجال، ثم اللغة، ثم المسافة. لا نصنّف أي جهة ولا نوصي بها.",checked:"الرسوم والمواعيد مأخوذة من أدلة عامة في 1 ديسمبر 2026. اتصل للتأكيد.",
+urgentBody:"اتصل الآن بجهة تتولى قضايا المحكمة. التغيب عن الجلسة قد يؤدي إلى أمر بالترحيل.",noHindi:"لا توجد جهة لديها موظفون يتحدثون الهندية. اطلب مترجمًا للهندية عند الاتصال.",interp:"يتوفر مترجمون",
+pr_free:"مجاني",pr_ccba:"25 دولارًا لمدة 30 دقيقة، ثم أتعاب المحامي",pr_esp:"مجاني أو رسوم بسيطة",pr_nsc:"حوالي 60 دولارًا",pr_small:"رسوم بسيطة؛ اتصل للسؤال",pr_slide:"حسب الدخل",
+n_limited:"أماكن محدودة؛ اتصل للسؤال عن القضايا الجديدة.",n_referral:"تحيلك إلى محامي هجرة خاص. الاثنين–الجمعة، 8:30 ص–4 م.",n_forms:"مساعدة في الاستمارات ودروس الجنسية.",n_hias:"بموعد فقط. التسجيل هاتفيًا: الأربعاء 9:30 ص–12 ظ، الخميس 2–4:30 م.",n_nsc:"تخدم مقاطعة تشستر.",n_text:"أرسل رسالة نصية أو اتصل.",n_css:"لا تقبل قضايا اللجوء أو العمل. تسجيل عبر الإنترنت على مدار الساعة.",n_acana:"لغات أفريقية كثيرة. الاثنين–الخميس، 10 ص–6 م.",n_youth:"للأطفال والشباب فقط. لا زيارات بدون موعد.",
+learnTitle:"مصطلحات أساسية",scamTitle:"تجنّب الاحتيال",s1:"فقط المحامون المرخّصون والممثلون المعتمدون من وزارة العدل يمكنهم تقديم استشارة قانونية في الهجرة.",s2:"\"النوتاريو\" ليس محاميًا في الولايات المتحدة.",s3:"لا توقّع أبدًا على استمارات فارغة أو كاذبة. احتفظ بكل إيصال ونسخة.",
+g_asylum_d:"حماية لمن يخاف الاضطهاد في بلده.",g_green_d:"إذن دائم بالعيش والعمل في الولايات المتحدة.",g_cit_d:"أن تصبح مواطنًا أمريكيًا، عادةً بعد سنوات من حمل البطاقة الخضراء.",g_daca_d:"حماية من الترحيل لبعض من جاؤوا أطفالاً.",g_tps_d:"حماية مؤقتة لأشخاص من دول تعاني حربًا أو كارثة.",g_court_d:"حيث يقرر القاضي إن كان يمكنك البقاء. احضر جلستك دائمًا.",
+moreHelp:"موارد إضافية",m211:"PA 211 (اتصل بـ 211)",mIlh:"الدليل الوطني للمساعدة القانونية",mEoir:"مقدمو الخدمات القانونية المجانية لدى وزارة العدل",mLocator:"محدد مواقع المحتجزين لدى ICE",
+t1h:"مصادر موثوقة",t1:"وزارة العدل، Immigration Advocates Network، HIAS PA وPA 211.",t2h:"خصوصية",t2:"لا أسماء، لا وضع هجرة، لا ملفات تعريف ارتباط.",t3h:"معلومات دقيقة",t3:"هل ترى خطأ؟ أبلغ عنه في القائمة.",
+footer:"أنشأه طالب متطوع في مالفرن، بنسلفانيا. للمعلومات فقط؛ ليس استشارة قانونية أو توصية. الترجمات قيد المراجعة من متحدثين أصليين."},
+
+hi:{lede:"मॉलवर्न, PA के पास जाँची-परखी गैर-लाभकारी संस्थाएँ और कानूनी क्लिनिक देखने के लिए चार सवालों के जवाब दें।",doneBody:"आपके नतीजे नीचे हैं। फ़िल्टर से इन्हें कभी भी बदलें।",
+q3:"पहली सलाह (कंसल्टेशन) के लिए आप कितना दे सकते हैं?",p0:"सिर्फ़ मुफ़्त ($0)",p50:"$50 तक",p100:"$100 तक",pany:"कोई भी राशि",fCost:"पहली सलाह",price:"पहली सलाह",
+none:"आपके सभी जवाबों से कुछ मेल नहीं खाता। \"कोई भी राशि\" या \"कोई भी भाषा\" चुनकर देखें।",orderNote:"क्रम: ज़रूरी होने पर कोर्ट का अनुभव, फिर भाषा, फिर दूरी। किसी संस्था को रैंक या सिफ़ारिश नहीं किया गया।",checked:"फ़ीस और समय 1 दिसंबर 2026 को सार्वजनिक निर्देशिकाओं से लिए गए। पुष्टि के लिए कॉल करें।",
+urgentBody:"अभी कोर्ट के मामले देखने वाली संस्था को कॉल करें। सुनवाई छूटने पर डिपोर्टेशन का आदेश हो सकता है।",noHindi:"किसी संस्था में हिंदी बोलने वाला स्टाफ़ दर्ज नहीं है। कॉल करते समय हिंदी दुभाषिया माँगें।",interp:"दुभाषिए उपलब्ध",
+pr_free:"मुफ़्त",pr_ccba:"30 मिनट के $25, फिर वकील की फ़ीस",pr_esp:"मुफ़्त या छोटी फ़ीस",pr_nsc:"लगभग $60",pr_small:"छोटी फ़ीस; पूछने के लिए कॉल करें",pr_slide:"आय के अनुसार",
+n_limited:"सीमित जगहें; नए मामलों के बारे में कॉल करके पूछें।",n_referral:"निजी इमिग्रेशन वकील के पास भेजती है। सोम–शुक्र, सुबह 8:30–शाम 4।",n_forms:"फ़ॉर्म में मदद और नागरिकता कक्षाएँ।",n_hias:"सिर्फ़ अपॉइंटमेंट से। फ़ोन इनटेक: बुध सुबह 9:30–12, गुरु दोपहर 2–4:30।",n_nsc:"चेस्टर काउंटी में सेवा।",n_text:"मैसेज या कॉल करें।",n_css:"शरण या रोज़गार के मामले नहीं। ऑनलाइन इनटेक 24/7।",n_acana:"कई अफ़्रीकी भाषाएँ। सोम–गुरु, सुबह 10–शाम 6।",n_youth:"सिर्फ़ बच्चे और युवा। बिना अपॉइंटमेंट नहीं।",
+learnTitle:"मुख्य शब्द",scamTitle:"धोखाधड़ी से बचें",s1:"सिर्फ़ लाइसेंस वाले वकील और DOJ से मान्यता प्राप्त प्रतिनिधि ही इमिग्रेशन की कानूनी सलाह दे सकते हैं।",s2:"\"नोटारियो\" अमेरिका में वकील नहीं होता।",s3:"खाली या गलत फ़ॉर्म पर कभी हस्ताक्षर न करें। हर रसीद और कॉपी रखें।",
+g_asylum_d:"अपने देश में उत्पीड़न से डरने वालों के लिए सुरक्षा।",g_green_d:"अमेरिका में स्थायी रूप से रहने और काम करने की अनुमति।",g_cit_d:"अमेरिकी नागरिक बनना, आमतौर पर कुछ साल ग्रीन कार्ड के बाद।",g_daca_d:"बचपन में लाए गए कुछ लोगों के लिए डिपोर्टेशन से सुरक्षा।",g_tps_d:"युद्ध या आपदा वाले देशों के लोगों के लिए अस्थायी सुरक्षा।",g_court_d:"जहाँ जज तय करता है कि आप रह सकते हैं या नहीं। सुनवाई में हमेशा जाएँ।",
+moreHelp:"और संसाधन",m211:"PA 211 (211 डायल करें)",mIlh:"राष्ट्रीय कानूनी मदद निर्देशिका",mEoir:"DOJ की मुफ़्त कानूनी सेवा सूची",mLocator:"ICE हिरासत लोकेटर",
+t1h:"जाँचे गए स्रोत",t1:"DOJ, Immigration Advocates Network, HIAS PA और PA 211।",t2h:"निजी",t2:"न नाम, न इमिग्रेशन स्टेटस, न कुकीज़।",t3h:"सटीक जानकारी",t3:"कोई गलती दिखी? उसी जगह पर बताएँ।",
+footer:"मॉलवर्न, PA के एक छात्र स्वयंसेवक द्वारा बनाया गया। सिर्फ़ जानकारी के लिए; कानूनी सलाह या सिफ़ारिश नहीं। अनुवाद मूल भाषियों द्वारा जाँचे जा रहे हैं।"},
+
+fr:{lede:"Répondez à quatre questions pour voir des associations et des cliniques juridiques vérifiées près de Malvern (PA).",doneBody:"Vos résultats sont ci-dessous. Ajustez-les à tout moment avec les filtres.",
+q3:"Combien pouvez-vous payer pour une première consultation ?",p0:"Gratuit seulement (0 $)",p50:"Jusqu'à 50 $",p100:"Jusqu'à 100 $",pany:"N'importe quel montant",fCost:"Première consultation",price:"Première consultation",
+none:"Aucun résultat pour toutes vos réponses. Essayez « N'importe quel montant » ou « N'importe quelle langue ».",orderNote:"Classés par expérience au tribunal en cas d'urgence, puis langue, puis distance. Aucun prestataire n'est classé ni recommandé.",checked:"Frais et horaires tirés d'annuaires publics le 1er décembre 2026. Appelez pour confirmer.",
+urgentBody:"Appelez maintenant un prestataire qui traite les dossiers au tribunal. Manquer une audience peut entraîner un ordre d'expulsion.",noHindi:"Aucun prestataire n'a de personnel parlant hindi. Demandez un interprète en hindi quand vous appelez.",interp:"Interprètes disponibles",
+pr_free:"Gratuit",pr_ccba:"25 $ pour 30 minutes, puis les honoraires de l'avocat",pr_esp:"Gratuit ou petits frais",pr_nsc:"Environ 60 $",pr_small:"Petits frais ; appelez pour savoir",pr_slide:"Selon les revenus",
+n_limited:"Places limitées ; appelez pour les nouveaux dossiers.",n_referral:"Vous oriente vers un avocat en immigration privé. Lun–ven, 8 h 30–16 h.",n_forms:"Aide aux formulaires et cours de citoyenneté.",n_hias:"Sur rendez-vous. Accueil téléphonique : mer 9 h 30–12 h, jeu 14 h–16 h 30.",n_nsc:"Dessert le comté de Chester.",n_text:"SMS ou appel.",n_css:"Pas d'asile ni d'emploi. Inscription en ligne 24 h/24.",n_acana:"Nombreuses langues africaines. Lun–jeu, 10 h–18 h.",n_youth:"Enfants et jeunes uniquement. Sans rendez-vous non accepté.",
+learnTitle:"Termes clés",scamTitle:"Évitez les arnaques",s1:"Seuls les avocats agréés et les représentants accrédités par le DOJ peuvent donner des conseils juridiques en immigration.",s2:"Un « notario » n'est pas un avocat aux États-Unis.",s3:"Ne signez jamais de formulaire vide ou faux. Gardez reçus et copies.",
+g_asylum_d:"Protection pour les personnes qui craignent des persécutions dans leur pays.",g_green_d:"Autorisation permanente de vivre et travailler aux États-Unis.",g_cit_d:"Devenir citoyen, en général après des années avec la carte verte.",g_daca_d:"Protection contre l'expulsion pour certaines personnes arrivées enfants.",g_tps_d:"Protection temporaire pour les ressortissants de pays en guerre ou sinistrés.",g_court_d:"Là où un juge décide si vous pouvez rester. Allez toujours à votre audience.",
+moreHelp:"Autres ressources",m211:"PA 211 (composez le 211)",mIlh:"Annuaire national d'aide juridique",mEoir:"Prestataires juridiques gratuits du DOJ",mLocator:"Localisateur de détenus de l'ICE",
+t1h:"Sources vérifiées",t1:"DOJ, Immigration Advocates Network, HIAS PA et PA 211.",t2h:"Confidentiel",t2:"Ni nom, ni statut d'immigration, ni cookies.",t3h:"Tenu à jour",t3:"Une erreur ? Signalez-la sur la fiche.",
+footer:"Créé par un élève bénévole de Malvern (PA). À titre informatif ; ni conseil juridique ni recommandation. Traductions en cours de vérification par des locuteurs natifs."},
+
+pt:{lede:"Responda quatro perguntas para ver organizações sem fins lucrativos e clínicas jurídicas verificadas perto de Malvern, PA.",doneBody:"Seus resultados estão abaixo. Ajuste quando quiser com os filtros.",
+q3:"Quanto você pode pagar por uma primeira consulta?",p0:"Só gratuito (US$ 0)",p50:"Até US$ 50",p100:"Até US$ 100",pany:"Qualquer valor",fCost:"Primeira consulta",price:"Primeira consulta",
+none:"Nada combina com todas as respostas. Tente \"Qualquer valor\" ou \"Qualquer idioma\".",orderNote:"Organizados por experiência em tribunal quando urgente, depois idioma, depois distância. Nenhum prestador é classificado ou recomendado.",checked:"Taxas e horários de diretórios públicos em 1º de dezembro de 2026. Ligue para confirmar.",
+urgentBody:"Ligue agora para um prestador que atua em casos no tribunal. Faltar a uma audiência pode resultar em ordem de deportação.",noHindi:"Nenhum prestador tem equipe que fale hindi. Peça um intérprete de hindi ao ligar.",interp:"Intérpretes disponíveis",
+pr_free:"Gratuito",pr_ccba:"US$ 25 por 30 minutos, depois os honorários do advogado",pr_esp:"Gratuito ou taxa pequena",pr_nsc:"Cerca de US$ 60",pr_small:"Taxa pequena; ligue para perguntar",pr_slide:"Conforme a renda",
+n_limited:"Vagas limitadas; ligue para perguntar sobre casos novos.",n_referral:"Encaminha para um advogado de imigração particular. Seg–sex, 8h30–16h.",n_forms:"Ajuda com formulários e aulas de cidadania.",n_hias:"Só com hora marcada. Atendimento por telefone: qua 9h30–12h, qui 14h–16h30.",n_nsc:"Atende o condado de Chester.",n_text:"Mande mensagem ou ligue.",n_css:"Não atende asilo nem emprego. Cadastro on-line 24 horas.",n_acana:"Muitas línguas africanas. Seg–qui, 10h–18h.",n_youth:"Só crianças e jovens. Sem atendimento sem hora marcada.",
+learnTitle:"Termos principais",scamTitle:"Evite golpes",s1:"Só advogados licenciados e representantes credenciados pelo DOJ podem dar orientação jurídica de imigração.",s2:"Um \"notário\" não é advogado nos Estados Unidos.",s3:"Nunca assine formulários em branco ou falsos. Guarde recibos e cópias.",
+g_asylum_d:"Proteção para quem teme perseguição no seu país.",g_green_d:"Permissão permanente para morar e trabalhar nos EUA.",g_cit_d:"Tornar-se cidadão, geralmente após anos com green card.",g_daca_d:"Proteção contra deportação para algumas pessoas trazidas quando crianças.",g_tps_d:"Proteção temporária para pessoas de países em guerra ou desastre.",g_court_d:"Onde um juiz decide se você pode ficar. Sempre compareça à audiência.",
+moreHelp:"Mais recursos",m211:"PA 211 (disque 211)",mIlh:"Diretório nacional de ajuda jurídica",mEoir:"Prestadores jurídicos gratuitos do DOJ",mLocator:"Localizador de detidos do ICE",
+t1h:"Fontes verificadas",t1:"DOJ, Immigration Advocates Network, HIAS PA e PA 211.",t2h:"Privado",t2:"Sem nomes, sem status imigratório, sem cookies.",t3h:"Sempre atualizado",t3:"Viu um erro? Informe na própria listagem.",
+footer:"Criado por um estudante voluntário em Malvern, PA. Apenas informativo; não é orientação jurídica nem recomendação. Traduções em revisão por falantes nativos."}
+};
+
+for (const l in OVR) Object.assign(T[l], OVR[l]);
+
+/* Providers: sourced from public directories, Dec 1, 2026. Distances are approximate driving miles from Malvern, PA 19355.
+   tier = highest likely first-consultation cost in dollars (0, 50 or 100); pkey = price label. */
+const ALL = ["court","asylum","family","citizen","daca","victim","youth"];
+const P = [
+ {id:"villanova",name:"Villanova Law – Clinic for Asylum, Refugee & Emigrant Services (CARES)",city:"Villanova, PA",dist:10,addr:"299 N. Spring Mill Rd, Villanova, PA 19085",phone:"610-519-6839",web:"https://www.villanova.edu/university/law/experience/clinics-externships/clinics/cares.html",tier:0,pkey:"pr_free",langs:["en","es"],interp:false,svc:["court","asylum","victim","youth"],court:true,note:"n_limited",src:[["Immigration Advocates Network","https://www.immigrationadvocates.org/nonprofit/volunteer/organization.393279-Villanova_University_School_of_Law_Clinic_for_Asylum_Refugee_and_Emigrant"]]},
+ {id:"ccba",name:"Chester County Bar Association – Lawyer Referral Service",city:"West Chester, PA",dist:9,addr:"15 W. Gay St, 2nd Floor, West Chester, PA 19380",phone:"610-429-1500",web:"https://www.chescobar.org",tier:50,pkey:"pr_ccba",langs:["en"],interp:false,svc:ALL,court:true,note:"n_referral",src:[["WomensLaw.org","https://www.womenslaw.org/find-help/pa/finding-lawyer/lawyer-referral-services"]]},
+ {id:"lch",name:"LCH Health and Community Services (La Comunidad Hispana)",city:"Kennett Square, PA",dist:21,addr:"731 W. Cypress St, Kennett Square, PA 19348",phone:"610-880-3503",web:"https://lchcommunityhealth.org/health-center-kennett-square/",tier:100,pkey:"pr_slide",langs:["es","en"],interp:false,svc:["family","citizen"],court:false,note:"n_forms",src:[["Immigration Advocates Network","https://www.immigrationadvocates.org/nonprofit/legaldirectory/organization.764862-LCH_Health_and_Community_Services_of_Kennett_Square_PA"],["HIAS PA list","https://hiaspa.org/wp-content/uploads/2026/07/List-of-Legal-Resources-updated.pdf"]]},
+ {id:"nsc",name:"Nationalities Service Center",city:"Philadelphia, PA",dist:24,addr:"1216 Arch St, 4th Floor, Philadelphia, PA 19107",phone:"215-893-8400",web:"https://nscphila.org",tier:100,pkey:"pr_nsc",langs:["en","es","ar","fr"],interp:false,svc:ALL,court:true,note:"n_nsc",src:[["Immigration Advocates Network","https://www.immigrationadvocates.org/legaldirectory/organization.585725"],["PA 211","https://www.pa211.org/agency/16457/52742/86363"]]},
+ {id:"hias",name:"HIAS Pennsylvania",city:"Philadelphia, PA",dist:24,addr:"123 S. Broad St, Suite 950, Philadelphia, PA 19109",phone:"215-832-0900",web:"https://hiaspa.org/get-help/access-our-services/",tier:100,pkey:"pr_small",langs:["en","es","ar","fr","pt"],interp:true,svc:ALL,court:true,note:"n_hias",src:[["HIAS PA","https://hiaspa.org/contact-us/"],["Immigration Advocates Network","https://www.immigrationadvocates.org/nonprofit/legaldirectory/organization.393274-HIAS_Pennsylvania"]]},
+ {id:"acana",name:"Africa Cultural Alliance of North America (ACANA)",city:"Philadelphia, PA",dist:23,addr:"5530 Chester Ave, 2nd Floor, Philadelphia, PA 19143",phone:"215-729-8225 ext. 5",tel:"2157298225,5",web:"https://www.acanaus.org",tier:100,pkey:"pr_small",langs:["en","ar","fr"],interp:true,svc:["court","asylum","family","citizen"],court:true,note:"n_acana",src:[["ImmigrationLawHelp.org","https://www.immigrationlawhelp.org/organization.393267"],["PA 211","https://search.pa211.org/search/63208cf7-2066-54e3-b8b7-396041280e78"]]},
+ {id:"css",name:"Catholic Social Services – Immigration Legal Services (Archdiocese of Philadelphia)",city:"Philadelphia, PA",dist:24,addr:"1601 Cherry St, Suite 1100, Philadelphia, PA 19102",phone:"215-854-7018",web:"https://www.cssimmigration.org",tier:100,pkey:"pr_small",langs:["en","es","fr"],interp:true,svc:["court","family","citizen","daca","victim"],court:true,note:"n_css",src:[["DOJ pro bono list","https://www.justice.gov/eoir/file/ProBonoPA/dl"],["HIAS PA list","https://hiaspa.org/wp-content/uploads/2026/07/List-of-Legal-Resources-updated.pdf"]]},
+ {id:"esperanza",name:"Esperanza Immigration Legal Services",city:"Philadelphia, PA",dist:28,addr:"4261 N. 5th St, Philadelphia, PA 19140",phone:"347-719-1402",web:"https://www.esperanza.us/eils",tier:50,pkey:"pr_esp",langs:["en","es"],interp:true,svc:["family","citizen","daca","victim"],court:false,note:"n_text",src:[["Esperanza","https://www.esperanza.us/EILS"],["Immigration Advocates Network","https://www.immigrationadvocates.org/nonprofit/legaldirectory/organization.393273-Esperanza_Immigration_Legal_Services"]]},
+ {id:"libertad",name:"Project Libertad",city:"Montgomery County, PA",dist:null,addr:"",phone:"484-302-8551",web:"https://www.projectlibertad.org",tier:0,pkey:"pr_free",langs:["en","es"],interp:false,svc:["youth","asylum","court"],court:true,note:"n_youth",src:[["DOJ pro bono list","https://www.justice.gov/eoir/file/ProBonoPA/dl"]]}
+];
+const PRICES = [["0","p0"],["50","p50"],["100","p100"],["any","pany"]];
+
+/* ===== State ===== */
+let lang = "en";
+try { const saved = localStorage.getItem("doorway-lang"); if (saved && T[saved]) lang = saved; else { const nav = (navigator.language||"en").slice(0,2); if (T[nav]) lang = nav; } } catch (e) {}
+const st = { step: 0, issue: "unsure", court: "no", cost: "any", hl: "any", done: false };
+const reported = new Set();
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+const t = (k, v) => { let s = (T[lang] && T[lang][k]) || T.en[k] || k; if (v) for (const x in v) s = s.replace("{"+x+"}", v[x]); return s; };
+const $ = id => document.getElementById(id);
+
+function setLang(l, user) {
+  lang = l;
+  try { localStorage.setItem("doorway-lang", l); } catch (e) {}
+  document.documentElement.lang = l;
+  document.documentElement.dir = l === "ar" ? "rtl" : "ltr";
+  if (user) track("lang-" + l);
+  renderAll();
+}
+function renderLangs() {
+  $("langs").innerHTML = LANGS.map(([c, n]) => `<button type="button" lang="${c}" data-l="${c}" aria-pressed="${c===lang}">${n}</button>`).join("");
+}
+function renderStatic() {
+  document.querySelectorAll("[data-t]").forEach(el => { el.textContent = t(el.dataset.t); });
+  $("gloss").innerHTML = ["asylum","green","cit","daca","tps","court"].map(k => `<dt>${esc(t("g_"+k))}</dt><dd>${esc(t("g_"+k+"_d"))}</dd>`).join("");
+  $("scam").innerHTML = ["s1","s2","s3"].map(k => `<li>${esc(t(k))}</li>`).join("");
+}
+
+/* ===== Intake form ===== */
+const QS = [
+  { key: "issue", q: "q1", opts: ISSUES.map(i => [i, "iss_"+i]) },
+  { key: "court", q: "q2", opts: [["yes","yes"],["no","no"],["unsure","unsure"]] },
+  { key: "cost",  q: "q3", opts: PRICES },
+  { key: "hl",    q: "q4", opts: LANGS.map(([c,n]) => [c, null, n]).concat([["any","lang_any"]]) }
+];
+function renderCard() {
+  const c = $("qcard");
+  const pct = st.done ? 100 : (st.step / 4) * 100;
+  const bar = `<span class="bar" aria-hidden="true"><i style="width:${pct}%"></i></span>`;
+  if (st.done) {
+    c.innerHTML = `<div class="fade"><div class="step">${bar}<span>4 / 4</span></div><h2>${esc(t("doneTitle"))}</h2><p style="margin:0 0 18px;color:var(--mute)">${esc(t("doneBody"))}</p><div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn main" href="#results">${esc(t("see"))}</a><button class="btn" type="button" id="reset">${esc(t("reset"))}</button></div></div>`;
+    return;
+  }
+  const q = QS[st.step];
+  c.innerHTML = `<div class="fade"><div class="step"><span>${esc(t("step",{n:st.step+1}))}</span>${bar}</div>
+  <h2 id="qh">${esc(t(q.q))}</h2>
+  <div class="opts" role="group" aria-labelledby="qh">${q.opts.map(([v,k,raw]) => `<button type="button" class="opt" data-k="${q.key}" data-v="${v}" ${raw?`lang="${v}"`:""}><span>${esc(raw || t(k))}</span></button>`).join("")}</div>
+  <div class="qfoot">${st.step>0?`<button class="link" type="button" id="back">${esc(t("back"))}</button>`:"<span></span>"}<button class="link" type="button" id="skip">${esc(t("skip"))}</button></div></div>`;
+}
+
+/* ===== Directory ===== */
+function fillFilters() {
+  $("fIssue").innerHTML = `<option value="unsure">${esc(t("all"))}</option>` + ISSUES.filter(i=>i!=="unsure").map(i => `<option value="${i}">${esc(t("svc_"+i))}</option>`).join("");
+  $("fCost").innerHTML = PRICES.map(([v,k]) => `<option value="${v}">${esc(t(k))}</option>`).join("");
+  $("fLang").innerHTML = `<option value="any">${esc(t("lang_any"))}</option>` + LANGS.map(([c,n]) => `<option value="${c}">${esc(n)}</option>`).join("");
+  $("fIssue").value = st.issue; $("fCost").value = st.cost; $("fLang").value = st.hl;
+}
+function match(p) {
+  if (st.issue !== "unsure" && !p.svc.includes(st.issue)) return false;
+  if (st.cost !== "any" && p.tier > Number(st.cost)) return false;
+  if (st.hl !== "any" && !p.langs.includes(st.hl) && !p.interp) return false;
+  return true;
+}
+const urgent = () => st.court === "yes" || st.issue === "court";
+function score(p) {
+  return (urgent() && !p.court ? 1000 : 0) + (st.hl !== "any" && !p.langs.includes(st.hl) ? 100 : 0) + (p.dist == null ? 60 : p.dist);
+}
+function entry(p) {
+  const tel = (p.tel || p.phone).replace(/[^0-9,+]/g, "");
+  const native = st.hl === "any" || p.langs.includes(st.hl);
+  const langLine = p.langs.map(l => LNAME[lang][l]).join(", ");
+  const maps = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(p.addr || p.name);
+  const interpLine = !native ? `<br><span class="interp">${esc(t("interpFor",{lang:LNAME[lang][st.hl]}))}</span>` : p.interp ? `<br><span class="interp">${esc(t("interp"))}</span>` : "";
+  return `<article class="entry fade">
+    <div>
+      <h3>${esc(p.name)}</h3>
+      <div class="meta">${esc(p.city)}${p.dist!=null?" · "+esc(t("miles",{n:p.dist})):""}</div>
+      ${p.addr?`<div class="meta">${esc(p.addr)}</div>`:""}
+      ${p.court?`<span class="tag">${esc(t("courtTag"))}</span>`:""}
+    </div>
+    <dl class="fields">
+      <dt>${esc(t("price"))}</dt><dd>${esc(t(p.pkey))}</dd>
+      <dt>${esc(t("handles"))}</dt><dd>${p.svc.map(s => esc(t("svc_"+s))).join(" · ")}</dd>
+      <dt>${esc(t("speaks"))}</dt><dd>${esc(langLine)}${interpLine}</dd>
+      <dt></dt><dd style="color:var(--mute)">${esc(t(p.note))}</dd>
+    </dl>
+    <div class="acts">
+      <a class="btn main" href="tel:${tel}" data-ev="contact-${p.id}-call">${esc(t("call"))} <span class="num">${esc(p.phone)}</span></a>
+      <a class="btn" href="${p.web}" data-ev="contact-${p.id}-web">${esc(t("web"))}</a>
+      ${p.addr?`<a class="btn" href="${maps}" data-ev="contact-${p.id}-map">${esc(t("dir"))}</a>`:""}
+    </div>
+    <div class="src"><span>${esc(t("source"))}: ${p.src.map(([n,u]) => `<a href="${u}">${esc(n)}</a>`).join(", ")}</span>
+      ${reported.has(p.id) ? `<span>${esc(t("reported"))}</span>` : `<button type="button" data-rep="${p.id}">${esc(t("report"))}</button>`}</div>
+  </article>`;
+}
+function renderResults() {
+  const list = P.filter(match).sort((a,b) => score(a) - score(b));
+  $("urgent").innerHTML = urgent() ? `<div class="alert" role="alert"><b>${esc(t("urgentTitle"))}</b>${esc(t("urgentBody"))}</div>` : "";
+  $("hindi").innerHTML = st.hl === "hi" ? `<div class="alert info">${esc(t("noHindi"))}</div>` : "";
+  $("count").textContent = t("count", {n: list.length});
+  $("list").innerHTML = list.length ? list.map(entry).join("") : `<p class="empty">${esc(t("none"))}</p>`;
+}
+function renderAll() { renderLangs(); renderStatic(); renderCard(); fillFilters(); renderResults(); }
+
+/* ===== Events ===== */
+document.addEventListener("click", e => {
+  const lb = e.target.closest("[data-l]"); if (lb) { setLang(lb.dataset.l, true); return; }
+  const o = e.target.closest(".opt");
+  if (o) {
+    st[o.dataset.k] = o.dataset.v;
+    if (st.step < 3) st.step++; else { st.done = true; track("search-" + st.issue + "-court_" + st.court + "-cost_" + st.cost + "-lang_" + st.hl); }
+    renderCard(); fillFilters(); renderResults();
+    const nb = document.querySelector("#qcard .opt, #qcard .btn"); if (nb) nb.focus({preventScroll:true});
+    return;
+  }
+  if (e.target.id === "back") { st.step = Math.max(0, st.step - 1); renderCard(); return; }
+  if (e.target.id === "skip") { Object.assign(st, {done:true, issue:"unsure", cost:"any", hl:"any", court:"no"}); track("search-skipped"); renderCard(); fillFilters(); renderResults(); $("results").scrollIntoView({behavior:"smooth"}); return; }
+  if (e.target.id === "reset") { Object.assign(st, {step:0, issue:"unsure", court:"no", cost:"any", hl:"any", done:false}); renderCard(); fillFilters(); renderResults(); return; }
+  const rep = e.target.closest("[data-rep]");
+  if (rep) { reported.add(rep.dataset.rep); track("report-" + rep.dataset.rep); renderResults(); return; }
+  const ev = e.target.closest("[data-ev]"); if (ev) track(ev.dataset.ev);
+  if (e.target.id === "fbYes" || e.target.id === "fbNo") {
+    track(e.target.id === "fbYes" ? "feedback-yes" : "feedback-no");
+    $("fbYes").disabled = $("fbNo").disabled = true;
+    $("fbMsg").textContent = t("fbThanks");
+  }
+});
+["fIssue","fCost","fLang"].forEach(id => $(id).addEventListener("change", ev => {
+  const map = {fIssue:"issue", fCost:"cost", fLang:"hl"}; st[map[id]] = ev.target.value; st.done = true;
+  track("filter-" + map[id] + "-" + ev.target.value); renderCard(); renderResults();
+}));
+
+setLang(lang, false);
+}
+</script>
+</body>
+</html>
